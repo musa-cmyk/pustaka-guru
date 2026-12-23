@@ -33,10 +33,9 @@
     ] }
   ],
   "untuk": [
-    { "id": "sd", "nama": "SD" },
+    { "id": "sd", "nama": "SD Negeri" },
     { "id": "mi", "nama": "MI" },
-    { "id": "sdit", "nama": "SDIT/SDIP" },
-    { "id": "diniyah", "nama": "Diniyah" }
+    { "id": "sdit", "nama": "SDIT/SDIP" }
   ],
   "tingkat": [
     { "id": "1", "nama": "Kelas 1" },
@@ -44,10 +43,7 @@
     { "id": "3", "nama": "Kelas 3" },
     { "id": "4", "nama": "Kelas 4" },
     { "id": "5", "nama": "Kelas 5" },
-    { "id": "6", "nama": "Kelas 6" },
-    { "id": "awal", "nama": "Diniyah Awaliyah" },
-    { "id": "menengah", "nama": "Diniyah Wustha" },
-    { "id": "lanjut", "nama": "Diniyah Ulya" }
+    { "id": "6", "nama": "Kelas 6" }
   ],
   "mapel": [
     { "id": "indonesia", "nama": "Bahasa Indonesia" },

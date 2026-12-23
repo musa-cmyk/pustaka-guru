@@ -5,13 +5,10 @@
   "deskripsi": "Daftar kompetensi Fiqih untuk tiga tingkat, membantu menyusun urutan materi antarkelas.",
   "link": "https://www.scribd.com/document/493045037/374871215-Kurikulum-Diniyah-Wustho-Ulya",
   "untuk": [
-    "diniyah"
+    "mi",
+    "sdit"
   ],
-  "tingkat": [
-    "awal",
-    "menengah",
-    "lanjut"
-  ],
+  "tingkat": [],
   "mapel": [
     "fiqih"
   ],

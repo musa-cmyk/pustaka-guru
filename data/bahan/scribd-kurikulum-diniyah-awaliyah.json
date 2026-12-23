@@ -5,11 +5,10 @@
   "deskripsi": "Standar kompetensi dan kompetensi dasar Fikih, Al-Qur'an, dan mapel lain untuk tingkat Awaliyah.",
   "link": "https://id.scribd.com/document/341728444/Kurikulum-Madrasah-Diniyah-1",
   "untuk": [
-    "diniyah"
+    "mi",
+    "sdit"
   ],
-  "tingkat": [
-    "awal"
-  ],
+  "tingkat": [],
   "mapel": [
     "fiqih",
     "quran"

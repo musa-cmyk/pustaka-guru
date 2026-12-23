@@ -1,7 +1,7 @@
 /** Satu-satunya tempat identitas situs. Ubah di sini saja. */
 const situs = {
   nama: 'Pustaka Guru',
-  slogan: 'Bahan mengajar untuk guru SD, MI, SDIT, dan diniyah, diisi bersama oleh sesama guru.',
+  slogan: 'Bahan mengajar untuk guru umum dan diniyah di SD, MI, dan SDIT/SDIP, diisi bersama oleh sesama guru.',
   repo: 'musa-cmyk/pustaka-guru',
   asal: 'https://musa-cmyk.github.io',
   dasar: '/pustaka-guru/',

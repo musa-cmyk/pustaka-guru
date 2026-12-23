@@ -33,7 +33,7 @@ test('link rusak: ditandai, lalu disembunyikan; link berbahaya dibuang', () => {
   assert.equal(siapkanBahan({ ...e, link: 'javascript:alert(1)' }).link, '');
   assert.equal(siapkanBahan({ id: 'x', sembunyi: true }), null);
 });
-const cari = (teks, f = {}) => { const q = uraikan(teks); return bahan.map((b) => ({ id: b.id, c: cocok({ rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), biaya: b.biaya }, { tingkat: q.kelas, ...f }), n: nilai({ judul: ratakan(b.judul), isi: ratakan([b.judul, b.deskripsi, b.rak.nama, ...b.mapel.map((m) => m.nama), ...Object.values(b.rinci)].join(' ')) }, q) })).filter((x) => x.c && x.n).map((x) => x.id); };
+const cari = (teks, f = {}) => { const q = uraikan(teks); return bahan.map((b) => ({ id: b.id, c: cocok({ rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), diniyah: b.mapel.some((x) => x.agama || x.diniyah), biaya: b.biaya }, { tingkat: q.kelas, ...f }), n: nilai({ judul: ratakan(b.judul), isi: ratakan([b.judul, b.deskripsi, b.rak.nama, ...b.mapel.map((m) => m.nama), ...Object.values(b.rinci)].join(' ')) }, q) })).filter((x) => x.c && x.n).map((x) => x.id); };
 test('pencarian memahami kalimat dan ejaan sehari-hari', () => {
   assert.ok(cari('aku butuh bahan pecahan kelas 4').includes('pecahan-kertas-lipat'));
   assert.ok(!cari('pecahan kelas 1').includes('pecahan-kertas-lipat'));
@@ -45,3 +45,5 @@ test('pencarian memahami kalimat dan ejaan sehari-hari', () => {
 test('filter mapel menyertakan bahan lintas mapel', () => { const h = cari('', { mapel: 'matematika' }); assert.ok(h.includes('tepuk-kelipatan') && h.includes('tiket-keluar') && !h.includes('dadu-kalimat')); });
 test('alamat formulir kosong menghasilkan teks kosong', () => assert.equal(typeof alamatForm('coba', 'x'), 'string'));
 test('pencarian longgar menerima sebagian kata', () => { const q = uraikan('game pecahan'); const b = { judul: ratakan('Pecahan Senilai'), isi: ratakan('Pecahan Senilai kertas') }; assert.equal(nilai(b, q), 0); assert.ok(nilai(b, q, true) > 0); });
+test('setiap bahan punya jenis sekolah dan memakai pilihan yang berlaku', () => { for (const n of readdirSync('data/bahan')) { const e = JSON.parse(readFileSync(`data/bahan/${n}`, 'utf8')); if (e.sembunyi) continue; assert.ok(e.untuk.length, n); for (const k of ['untuk', 'tingkat', 'mapel']) for (const id of e[k]) assert.ok(pilihan[k].some((p) => p.id === id), `${n}: ${id}`); } });
+test('filter semua mapel diniyah', () => { const h = cari('', { mapel: 'diniyah' }); assert.ok(h.includes('estafet-urutan-wudu') && h.includes('tunjuk-benda-arab') && !h.includes('tepuk-kelipatan') && !h.includes('tiket-keluar')); });

@@ -6,7 +6,7 @@ const ID = '1AbCdEfGhIjKlMnOpQrStUvWxYz012345';
 const DRIVE = `https://drive.google.com/file/d/${ID}/view?usp=sharing`;
 const TAUTAN = 'https://musa-cmyk.github.io/pustaka-guru/tautan.json';
 const web = { [DRIVE]: 200, [TAUTAN]: [200, '[]'] };
-const jawaban = { Judul: 'PPT Pecahan', 'Deskripsi singkat': 'Slide pecahan senilai.', 'Link bahan': DRIVE, 'Cocok untuk': ['SD', 'MI'], 'Kelas atau tingkat': ['Kelas 4'], 'Mata pelajaran': ['Matematika'], Biaya: 'Gratis', 'Nama yang ditampilkan': 'Bu Rina', Rak: 'PPT & Media', 'Format berkas': 'PPTX' };
+const jawaban = { Judul: 'PPT Pecahan', 'Deskripsi singkat': 'Slide pecahan senilai.', 'Link bahan': DRIVE, 'Cocok untuk': ['SD Negeri', 'MI'], 'Kelas atau tingkat': ['Kelas 4'], 'Mata pelajaran': ['Matematika'], Biaya: 'Gratis', 'Nama yang ditampilkan': 'Bu Rina', Rak: 'PPT & Media', 'Format berkas': 'PPTX' };
 const polos = (x) => JSON.parse(JSON.stringify(x));
 const alamat = (nama) => [nama, 'contoh.sch.id'].join('@');
 

@@ -4,14 +4,15 @@ import Dasar from '../layouts/Dasar.astro';
 import { bahan, namaTingkat, pilihan } from '../lib/data.mjs';
 import situs from '../situs.mjs';
 const tab = [{ id: '', nama: 'Semua', ikon: 'library-big' }, ...pilihan.rak, { id: 'favorit', nama: 'Favorit', ikon: 'bookmark' }];
-const data = (b) => JSON.stringify({ id: b.id, judul: b.judul, rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), biaya: b.biaya, coba: b.coba.length, isi: [b.judul, b.deskripsi, b.rak.nama, b.penyumbang, b.inang, ...b.untuk.map((x) => x.nama), ...b.mapel.map((x) => x.nama), ...Object.values(b.rinci)].join(' ').slice(0, 1200) });
+const agama = (b) => b.mapel.some((m) => m.agama || m.diniyah);
+const data = (b) => JSON.stringify({ id: b.id, judul: b.judul, rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), diniyah: agama(b), biaya: b.biaya, coba: b.coba.length, isi: [b.judul, b.deskripsi, b.rak.nama, agama(b) ? 'diniyah' : '', b.penyumbang, b.inang, ...b.untuk.map((x) => x.nama), ...b.mapel.map((x) => x.nama), ...Object.values(b.rinci)].join(' ').slice(0, 1200) });
 const umum = pilihan.mapel.filter((m) => !m.agama && !m.diniyah), diniyah = pilihan.mapel.filter((m) => m.agama || m.diniyah);
 ---
 <Dasar beranda>
   <Fragment slot="kepala">
     <section class="wadah pembuka">
       <h1>Bahan mengajar, dari guru untuk guru.</h1>
-      <p>Administrasi, game kelas, PPT, dan bacaan untuk SD, MI, SDIT, dan diniyah.</p>
+      <p>Administrasi, game kelas, PPT, dan bacaan untuk guru umum dan guru diniyah di SD, MI, dan SDIT/SDIP.</p>
       <form id="form-cari" class="cari" role="search"><Ikon nama="search" ukuran={22} /><input id="cari" type="search" autocomplete="off" aria-label="Cari bahan" placeholder="Misalnya: pecahan kelas 4" /></form>
     </section>
     <div class="tab-tab wadah" role="group" aria-label="Pilih rak">{tab.map((r) => <button type="button" data-rak={r.id} aria-pressed={String(r.id === '')}><Ikon nama={r.ikon} ukuran={18} /><span>{r.nama}</span><small>{r.id === 'favorit' ? 0 : bahan.filter((b) => !r.id || b.rak.id === r.id).length}</small></button>)}</div>
@@ -20,7 +21,7 @@ const umum = pilihan.mapel.filter((m) => !m.agama && !m.diniyah), diniyah = pili
     <div class="saring">
       <label>Untuk<select id="untuk"><option value="">Semua sekolah</option>{pilihan.untuk.map((u) => <option value={u.id}>{u.nama}</option>)}</select></label>
       <label>Kelas<select id="tingkat"><option value="">Semua kelas</option>{pilihan.tingkat.map((t) => <option value={t.id}>{t.nama}</option>)}</select></label>
-      <label>Mapel<select id="mapel"><option value="">Semua mapel</option><optgroup label="Umum">{umum.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup><optgroup label="Diniyah">{diniyah.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup></select></label>
+      <label>Mapel<select id="mapel"><option value="">Semua mapel</option><optgroup label="Umum">{umum.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup><optgroup label="Diniyah"><option value="diniyah">Semua mapel diniyah</option>{diniyah.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup></select></label>
       <label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option></select></label>
       <label>Urutkan<select id="urut"><option value="baru">Terbaru</option><option value="coba">Paling banyak dicoba</option><option value="judul">Judul A–Z</option></select></label>
     </div>

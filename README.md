@@ -1,6 +1,6 @@
 # Pustaka Guru
 
-**Bahan mengajar untuk guru SD, MI, SDIT, dan diniyah, diisi bersama oleh sesama guru.**
+**Bahan mengajar untuk guru umum dan diniyah di SD, MI, dan SDIT/SDIP, diisi bersama oleh sesama guru.**
 
 Buka: **https://musa-cmyk.github.io/pustaka-guru/**
 
@@ -60,7 +60,7 @@ Sebelum menyetujui, buka berkasnya dan pastikan tidak ada nama, foto, atau nilai
 | Yang diubah | Tempatnya |
 |---|---|
 | Bahan | `data/bahan/<kode>.json` |
-| Pilihan rak, sekolah, tingkat, mapel | `data/pilihan.json`, lalu `npm run skrip`, tempel ulang `Kode.gs`, dan sesuaikan pilihan di Google Form |
+| Pilihan rak, sekolah, tingkat, mapel | `data/pilihan.json`, lalu `npm run skrip`, tempel ulang `Kode.gs`, dan jalankan lagi **2. Siapkan formulir** |
 | Nama pendukung | `data/pendukung.json`, misalnya `[{ "nama": "Hamba Allah", "pesan": "Semoga berkah" }]` |
 | Pengumuman lonceng dan link donasi | `meta/info.json` |
 | Nama, alamat, atribusi | `src/situs.mjs` |
