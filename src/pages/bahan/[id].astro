@@ -1,0 +1,61 @@
+---
+import Ikon from '../../components/Ikon.astro';
+import Dasar from '../../layouts/Dasar.astro';
+import { alamatForm, bahan, formatTanggal, namaTingkat } from '../../lib/data.mjs';
+import situs from '../../situs.mjs';
+export const getStaticPaths = () => bahan.map((b) => ({ params: { id: b.id }, props: { b } }));
+const { b } = Astro.props;
+const url = `${situs.alamat}bahan/${b.id}/`;
+const coba = alamatForm('coba', b.id), saran = alamatForm('saran', b.id);
+const scribd = /(^|\.)scribd\.com$/.test(b.inang);
+const doi = /^10\.\d{4,9}\/\S+$/.test(b.rinci.doi ?? '') ? b.rinci.doi : '';
+---
+<Dasar judul={b.judul} deskripsi={b.deskripsi} gambar={b.id}>
+  <article class="wadah detail">
+    <a class="kembali" href={`${situs.dasar}?rak=${b.rak.id}`}><Ikon nama="arrow-left" ukuran={18} />{b.rak.nama}</a>
+    <header>
+      <h1>{b.judul}</h1>
+      <p class="pengantar">{b.deskripsi}</p>
+      <div class="tombol-tombol">
+        {b.link && <a class="tombol utama besar" href={b.link} target="_blank" rel="noopener nofollow" data-buka><Ikon nama="external-link" ukuran={18} />Buka di {b.inang}</a>}
+        {coba && <a class:list={['tombol besar', { utama: !b.link }]} href={coba} target="_blank" rel="noopener"><Ikon nama="check" ukuran={18} />Saya sudah coba</a>}
+        <button class="tombol besar" type="button" data-favorit={b.id} aria-pressed="false"><Ikon nama="bookmark" ukuran={18} /><span>Simpan</span></button>
+        <button class="tombol besar" type="button" id="bagikan" data-judul={b.judul} data-teks={`${b.judul}: ${b.deskripsi}`} data-url={url}><Ikon nama="share-2" ukuran={18} />Bagikan</button>
+      </div>
+    </header>
+    {b.bermasalah && <p class="kotak-awas"><Ikon nama="triangle-alert" /><span><strong>Link sedang bermasalah.</strong> Penyumbangnya sudah diberi tahu. Coba lagi beberapa hari lagi.</span></p>}
+    {scribd && <p class="kotak-awas"><Ikon nama="info" /><span>Dokumen ini diunggah pengguna Scribd, bukan terbitan resmi. Periksa isinya sebelum dipakai. Mengunduhnya umumnya perlu langganan.</span></p>}
+    <div class="dua-kolom">
+      <div class="prosa">
+        {b.rinci.tujuan && <><h2>Tujuan</h2><p>{b.rinci.tujuan}</p></>}
+        {b.langkah.length > 0 && <><h2>{b.rak.id === 'game' ? 'Cara main' : 'Langkah kegiatan'}</h2><ol class="langkah">{b.langkah.map((l) => <li>{l}</li>)}</ol></>}
+        {b.rinci.terapan && <><h2>Yang bisa dicoba di kelas</h2>{b.rinci.terapan.split('\n').filter(Boolean).map((p) => <p>{p}</p>)}</>}
+        {b.sumber && <><h2>Sumber</h2><p>{b.sumber}</p></>}
+        <h2>Catatan guru yang sudah mencoba</h2>
+        {b.coba.length ? <ul class="catatan-guru">{b.coba.map((c) => <li><p>{c.catatan}</p><small>{[c.nama, c.kelas, formatTanggal(c.tanggal)].filter(Boolean).join(' · ')}</small></li>)}</ul> : <p class="redup">Belum ada catatan. {coba ? <>Sudah mencobanya? <a href={coba} target="_blank" rel="noopener">Ceritakan hasilnya</a> supaya guru lain terbantu.</> : 'Formulir catatan segera dibuka.'}</p>}
+      </div>
+      <aside class="keterangan">
+        <dl>
+          <div><dt>Untuk</dt><dd>{b.untuk.map((u) => u.nama).join(', ')}</dd></div>
+          <div><dt>Kelas</dt><dd>{namaTingkat(b)}</dd></div>
+          <div><dt>Mapel</dt><dd>{b.mapel.map((m) => m.nama).join(', ')}</dd></div>
+          {b.fakta.map((f) => <div><dt>{f.label}</dt><dd>{f.label === 'DOI' && doi ? <a href={`https://doi.org/${doi}`} rel="noopener">{doi}</a> : f.isi}</dd></div>)}
+          <div><dt>Biaya</dt><dd>{b.biaya === 'berbayar' ? 'Berbayar' : 'Gratis'}</dd></div>
+          <div><dt>Penyumbang</dt><dd>{b.penyumbang}{b.sekolah && <small>{b.sekolah}</small>}</dd></div>
+          <div><dt>Ditambahkan</dt><dd>{formatTanggal(b.ditambahkan)}</dd></div>
+          {b.link && <div><dt>Link diperiksa</dt><dd>{b.diperiksa ? formatTanggal(b.diperiksa) : 'Belum'}</dd></div>}
+        </dl>
+        {b.link && <p class="redup">Berkas berada di luar situs ini dan tetap milik pembuatnya.</p>}
+        {saran && <a class="tautan-ikon" href={saran} target="_blank" rel="noopener"><Ikon nama="flag" ukuran={16} />Laporkan atau beri saran</a>}
+      </aside>
+    </div>
+  </article>
+  <dialog id="panel-bagikan" aria-labelledby="judul-bagikan">
+    <div class="kepala-dialog"><h2 id="judul-bagikan">Bagikan bahan ini</h2><button class="tombol-ikon" type="button" data-tutup aria-label="Tutup"><Ikon nama="x" /></button></div>
+    <div class="pilihan-bagikan">
+      <a class="tombol utama besar" href={`https://wa.me/?text=${encodeURIComponent(`${b.judul}: ${b.deskripsi}\n${url}`)}`} target="_blank" rel="noopener"><Ikon nama="message-circle" ukuran={18} />Kirim lewat WhatsApp</a>
+      <button class="tombol besar" type="button" id="salin"><Ikon nama="link" ukuran={18} /><span aria-live="polite">Salin link</span></button>
+    </div>
+  </dialog>
+  <script>import '../../scripts/bagikan.js';</script>
+</Dasar>

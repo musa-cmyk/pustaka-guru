@@ -1,0 +1,30 @@
+{
+  "id": "tunjuk-benda-arab",
+  "judul": "Tunjuk Benda dalam Bahasa Arab",
+  "rak": "ide",
+  "deskripsi": "Belajar kosakata dari benda di dalam kelas sambil bergerak, tanpa menghafal daftar.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "awal"
+  ],
+  "mapel": [
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa mengenali dan mengucapkan lima nama benda di kelas.",
+    "durasi": "20 menit",
+    "alat": "Label kata untuk ditempel",
+    "langkah": "Kenalkan lima kata sambil memegang bendanya: كِتَابٌ (buku), قَلَمٌ (pena), بَابٌ (pintu), كُرْسِيٌّ (kursi), مَكْتَبٌ (meja).\nGuru menyebut satu kata, siswa menunjuk bendanya.\nBalik: guru menunjuk benda, siswa menyebut katanya.\nSiswa memimpin permainan secara bergantian.\nTempel labelnya dan biarkan terpasang selama seminggu."
+  }
+}

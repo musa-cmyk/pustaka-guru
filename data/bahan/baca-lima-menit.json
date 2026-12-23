@@ -1,0 +1,27 @@
+{
+  "id": "baca-lima-menit",
+  "judul": "Baca Lima Menit, Cerita Satu Menit",
+  "rak": "ide",
+  "deskripsi": "Kebiasaan membaca singkat setiap pagi yang ditutup dengan bercerita kepada teman sebangku.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "indonesia",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Membiasakan membaca dan menceritakan kembali.",
+    "durasi": "6–8 menit setiap hari",
+    "alat": "Buku pilihan siswa",
+    "langkah": "Siswa membaca buku pilihannya selama lima menit tanpa gangguan. Guru ikut membaca.\nSiswa bercerita kepada teman sebangku selama satu menit.\nTeman mengajukan satu pertanyaan.\nSeminggu sekali, dua siswa bercerita di depan kelas."
+  }
+}

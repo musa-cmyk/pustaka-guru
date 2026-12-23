@@ -1,0 +1,28 @@
+{
+  "id": "sambung-ayat",
+  "judul": "Sambung Ayat Berantai",
+  "rak": "game",
+  "deskripsi": "Guru membaca satu ayat, siswa melanjutkannya bergiliran. Membantu murajaah tanpa terasa seperti ujian.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "tahfiz",
+    "quran"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Seluruh kelas atau dua kelompok",
+    "alat": "Mushaf untuk guru",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Pilih surat yang sudah dihafal seluruh kelas.\nGuru membaca satu ayat, lalu menunjuk kelompok yang melanjutkan.\nSetiap siswa membaca satu ayat, lalu mempersilakan teman di sebelahnya.\nKalau ada yang lupa, kelompoknya boleh membantu.\nGuru membetulkan bacaan setelah siswa selesai, bukan di tengah ayat."
+  },
+  "sumber": "Surat pendek dalam Juz 30 yang sedang dihafal di kelas"
+}

@@ -1,0 +1,33 @@
+---
+import Ikon from '../components/Ikon.astro';
+import Dasar from '../layouts/Dasar.astro';
+import { alamatForm } from '../lib/data.mjs';
+const kirim = alamatForm('kirim');
+const langkah = [
+  ['Simpan di Google Drive milikmu', 'Untuk video, game, atau jurnal, pakai link aslinya. Ide mengajar dan game tanpa gawai boleh tanpa link.'],
+  ['Buka aksesnya', 'Di Drive, tekan Bagikan. Pada Akses umum, pilih "Siapa saja yang memiliki link", lalu biarkan perannya Pelihat.'],
+  ['Salin link dan isi formulir', 'Perlu masuk dengan akun Google. Emailmu hanya dipakai untuk memberi kabar dan tidak ditampilkan.'],
+  ['Tunggu kabar lewat email', 'Link diperiksa otomatis, lalu pengelola melihat isinya. Kalau ada yang kurang, kamu bisa memperbaikinya tanpa mengisi ulang.'],
+];
+---
+<Dasar judul="Kirim bahan" deskripsi="Bagikan bahan mengajarmu ke Pustaka Guru.">
+  <article class="wadah sempit">
+    <h1>Bagikan bahan andalanmu</h1>
+    <p class="pengantar">Bahan yang sederhana pun bisa menghemat waktu guru lain.</p>
+    <ol class="langkah besar">{langkah.map(([judul, isi]) => <li><h2>{judul}</h2><p>{isi}</p></li>)}</ol>
+    {kirim ? <a class="tombol utama besar" href={kirim} target="_blank" rel="noopener"><Ikon nama="plus" ukuran={18} />Buka formulir</a> : <p class="kotak-awas"><Ikon nama="clock" /><span>Formulir pengiriman sedang disiapkan. Silakan kembali beberapa saat lagi.</span></p>}
+    <section class="prosa pisah">
+      <h2>Yang perlu dijaga</h2>
+      <ul>
+        <li>Hapus nama, foto, dan nilai siswa dari berkas.</li>
+        <li>Bagikan karya sendiri, atau yang memang boleh dibagikan. Bukan buku pindaian atau materi berbayar milik orang lain.</li>
+        <li>Untuk materi agama, tulis sumber ayat, hadis, atau kitabnya.</li>
+        <li>Link Scribd boleh dikirim, tetapi ditandai berbayar karena unduhannya umumnya perlu langganan.</li>
+        <li>Jangan menghapus berkas atau mengunci aksesnya setelah tampil.</li>
+      </ul>
+      <p>Berkas tetap milikmu. Judul, deskripsi, dan langkah yang kamu tulis di formulir boleh dipakai ulang dengan lisensi <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.id">CC BY-SA 4.0</a>.</p>
+      <h2>Pasang di layar utama</h2>
+      <p>Di Android atau laptop, tekan <strong>Pasang aplikasi</strong> di bagian bawah halaman. Di iPhone, buka dengan Safari, tekan Bagikan, lalu pilih <strong>Tambah ke Layar Utama</strong>.</p>
+    </section>
+  </article>
+</Dasar>

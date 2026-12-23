@@ -1,0 +1,41 @@
+---
+import Ikon from '../components/Ikon.astro';
+import Dasar from '../layouts/Dasar.astro';
+import { bahan, namaTingkat, pilihan } from '../lib/data.mjs';
+import situs from '../situs.mjs';
+const tab = [{ id: '', nama: 'Semua', ikon: 'library-big' }, ...pilihan.rak, { id: 'favorit', nama: 'Favorit', ikon: 'bookmark' }];
+const data = (b) => JSON.stringify({ id: b.id, judul: b.judul, rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), biaya: b.biaya, coba: b.coba.length, isi: [b.judul, b.deskripsi, b.rak.nama, b.penyumbang, b.inang, ...b.untuk.map((x) => x.nama), ...b.mapel.map((x) => x.nama), ...Object.values(b.rinci)].join(' ').slice(0, 1200) });
+const umum = pilihan.mapel.filter((m) => !m.agama && !m.diniyah), diniyah = pilihan.mapel.filter((m) => m.agama || m.diniyah);
+---
+<Dasar beranda>
+  <Fragment slot="kepala">
+    <section class="wadah pembuka">
+      <h1>Bahan mengajar, dari guru untuk guru.</h1>
+      <p>Administrasi, game kelas, PPT, dan bacaan untuk SD, MI, SDIT, dan diniyah.</p>
+      <form id="form-cari" class="cari" role="search"><Ikon nama="search" ukuran={22} /><input id="cari" type="search" autocomplete="off" aria-label="Cari bahan" placeholder="Misalnya: pecahan kelas 4" /></form>
+    </section>
+    <div class="tab-tab wadah" role="group" aria-label="Pilih rak">{tab.map((r) => <button type="button" data-rak={r.id} aria-pressed={String(r.id === '')}><Ikon nama={r.ikon} ukuran={18} /><span>{r.nama}</span><small>{r.id === 'favorit' ? 0 : bahan.filter((b) => !r.id || b.rak.id === r.id).length}</small></button>)}</div>
+  </Fragment>
+  <section id="map" class="map wadah" aria-label="Daftar bahan">
+    <div class="saring">
+      <label>Untuk<select id="untuk"><option value="">Semua sekolah</option>{pilihan.untuk.map((u) => <option value={u.id}>{u.nama}</option>)}</select></label>
+      <label>Kelas<select id="tingkat"><option value="">Semua kelas</option>{pilihan.tingkat.map((t) => <option value={t.id}>{t.nama}</option>)}</select></label>
+      <label>Mapel<select id="mapel"><option value="">Semua mapel</option><optgroup label="Umum">{umum.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup><optgroup label="Diniyah">{diniyah.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup></select></label>
+      <label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option></select></label>
+      <label>Urutkan<select id="urut"><option value="baru">Terbaru</option><option value="coba">Paling banyak dicoba</option><option value="judul">Judul A–Z</option></select></label>
+    </div>
+    <div class="baris-status"><p id="status" aria-live="polite">{bahan.length} bahan</p><button id="hapus" class="tautan" type="button" data-hapus hidden>Hapus pencarian dan filter</button></div>
+    <ul id="daftar" class="daftar">{bahan.map((b) => <li data-b={data(b)}>
+      <span class="ikon-rak" title={b.rak.nama}><Ikon nama={b.rak.ikon} ukuran={22} label={b.rak.nama} /></span>
+      <div class="isi-baris"><h2><a href={`${situs.dasar}bahan/${b.id}/`} data-buka>{b.judul}</a></h2><p>{b.deskripsi}</p>
+        <p class="ciri">{[b.untuk.map((u) => u.nama).join(', '), namaTingkat(b), b.mapel.length > 2 ? `${b.mapel.length} mapel` : b.mapel.map((m) => m.nama).join(', '), b.rinci.durasi].filter(Boolean).map((t) => <span>{t}</span>)}{b.biaya === 'berbayar' && <span class="awas">Berbayar</span>}{b.coba.length > 0 && <span class="dicoba"><Ikon nama="check" ukuran={15} />Dicoba {b.coba.length} guru</span>}{b.bermasalah && <span class="awas">Link sedang bermasalah</span>}</p></div>
+      <button class="tombol-ikon" type="button" data-favorit={b.id} aria-pressed="false" aria-label={`Simpan ${b.judul}`}><Ikon nama="bookmark" /></button>
+    </li>)}</ul>
+    <button id="lebih" class="tombol besar" type="button" hidden>Tampilkan lagi</button>
+    <div id="kosong" class="kosong" hidden>
+      <p id="kosong-favorit" hidden>Belum ada favorit. Tekan ikon penanda di samping bahan untuk menyimpannya di perangkat ini.</p>
+      <div id="kosong-hasil"><p>Belum ada bahan yang cocok. Coba kata yang lebih umum, atau jadilah yang pertama mengirimnya.</p><div class="tombol-tombol"><button class="tombol" type="button" data-hapus>Hapus filter</button><a class="tombol utama" href={`${situs.dasar}kirim/`}>Kirim bahan</a></div></div>
+    </div>
+  </section>
+  <script>import '../scripts/daftar.js';</script>
+</Dasar>

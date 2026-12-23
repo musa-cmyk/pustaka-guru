@@ -1,0 +1,23 @@
+{
+  "id": "sibi",
+  "judul": "SIBI, Buku Teks Resmi",
+  "rak": "administrasi",
+  "deskripsi": "Sistem Informasi Perbukuan Indonesia. Buku teks dan buku cerita dari Kemendikdasmen yang bisa dibaca dan diunduh gratis.",
+  "link": "https://buku.kemendikdasmen.go.id/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "jenis": "Buku dan perangkat ajar",
+    "format": "Situs web dan PDF"
+  }
+}

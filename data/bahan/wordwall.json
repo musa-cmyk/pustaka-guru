@@ -1,0 +1,27 @@
+{
+  "id": "wordwall",
+  "judul": "Wordwall",
+  "rak": "game",
+  "deskripsi": "Pembuat kuis, roda acak, dan mencocokkan pasangan. Paket gratisnya terbatas pada 3 aktivitas buatan sendiri.",
+  "link": "https://wordwall.net/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–20 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Proyektor atau gawai siswa",
+    "kebutuhan": "Perlu internet",
+    "langkah": "Daftar sebagai guru, lalu pilih satu templat.\nIsi pertanyaan dan jawabannya.\nTampilkan di proyektor, atau bagikan link supaya siswa bermain di gawai.\nBahas soal yang paling banyak keliru."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "phet-indonesia",
+  "judul": "PhET, Simulasi Interaktif",
+  "rak": "ppt",
+  "deskripsi": "Simulasi matematika dan sains dari University of Colorado, sebagian sudah berbahasa Indonesia. Cocok untuk percobaan yang alatnya tidak tersedia.",
+  "link": "https://phet.colorado.edu/in",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ipas",
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Simulasi di browser",
+    "edit": "Hanya bisa dilihat"
+  }
+}

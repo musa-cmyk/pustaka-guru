@@ -1,0 +1,24 @@
+{
+  "id": "scribd-jurnal-harian-guru",
+  "judul": "Format Jurnal Harian Mengajar",
+  "rak": "administrasi",
+  "deskripsi": "Contoh tabel jurnal tiga halaman: mapel, jadwal, bahan ajar, kendala, dan kehadiran.",
+  "link": "https://www.scribd.com/document/423071425/Jurnal-Harian-Mengajar-Guru",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "berbayar",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "jenis": "Jurnal mengajar",
+    "format": "Dokumen di Scribd; unduhan umumnya perlu langganan",
+    "tahun": "2019/2020"
+  }
+}

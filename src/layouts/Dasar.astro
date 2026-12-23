@@ -1,0 +1,79 @@
+---
+import '@fontsource-variable/plus-jakarta-sans/wght.css';
+import '@fontsource/noto-naskh-arabic/arabic-500.css';
+import '../styles/utama.css';
+import Ikon from '../components/Ikon.astro';
+import Lambang from '../components/Lambang.astro';
+import { alamatForm } from '../lib/data.mjs';
+import situs from '../situs.mjs';
+const { judul, deskripsi = situs.slogan, gambar = 'beranda', beranda = false } = Astro.props;
+const judulPenuh = judul ? `${judul} · ${situs.nama}` : `${situs.nama}: ${situs.slogan}`;
+const b = situs.dasar;
+const alamat = new URL(Astro.url.pathname, situs.asal);
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{judulPenuh}</title>
+    <meta name="description" content={deskripsi} />
+    <meta name="author" content={`${situs.pembuat}, ${situs.brand}`} />
+    <link rel="canonical" href={alamat} />
+    <meta property="og:title" content={judulPenuh} />
+    <meta property="og:description" content={deskripsi} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={situs.nama} />
+    <meta property="og:url" content={alamat} />
+    <meta property="og:image" content={`${situs.alamat}bagikan/${gambar}.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#134235" />
+    <script is:inline src={`${b}awal.js`}></script>
+    <link rel="icon" href={`${b}favicon.ico`} sizes="32x32" />
+    <link rel="icon" href={`${b}ikon/ikon.svg`} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={`${b}ikon/apple-touch-icon.png`} />
+    <meta name="apple-mobile-web-app-title" content={situs.nama} />
+    <link rel="manifest" href={`${b}manifest.webmanifest`} />
+  </head>
+  <body data-dasar={b} data-ajakan={situs.ajakanSetelah} class:list={{ beranda }}>
+    <a class="lompat" href="#isi">Langsung ke isi</a>
+    <div class="kepala">
+      <header class="atas wadah">
+        <a class="merek" href={b}><Lambang ukuran={36} /><span>{situs.nama}</span></a>
+        <nav aria-label="Utama">
+          <a class="tautan-nav" href={`${b}tentang/`}>Tentang</a>
+          <a class="tombol-ikon tidak-di-hp" href={`${b}tentang/#dukung`} aria-label="Dukung pengembang" title="Dukung pengembang"><Ikon nama="coffee" /></a>
+          <button class="tombol-ikon" id="tema" type="button" aria-label="Ganti tema"><span class="bila-terang"><Ikon nama="moon" /></span><span class="bila-gelap"><Ikon nama="sun" /></span></button>
+          <button class="tombol-ikon" id="lonceng" type="button" aria-label="Pemberitahuan" title="Pemberitahuan"><Ikon nama="bell" /><span class="lencana" id="lencana" hidden></span></button>
+          <a class="tombol utama" href={`${b}kirim/`}><Ikon nama="plus" ukuran={18} /><span>Kirim bahan</span></a>
+        </nav>
+      </header>
+      <slot name="kepala" />
+    </div>
+    <main id="isi"><slot /></main>
+    <footer class="bawah">
+      <div class="wadah">
+        <p>by <a href={`${b}tentang/#pembuat`}>{situs.pembuat}</a> · {situs.brand}</p>
+        <ul>
+          <li><a href={`${b}tentang/`}>Tentang</a></li>
+          <li><a href={`${b}tentang/#dukung`}>Dukung</a></li>
+          {alamatForm('saran') && <li><a href={alamatForm('saran')} target="_blank" rel="noopener">Beri saran</a></li>}
+          <li><a href={situs.github}>Kode sumber</a></li>
+          <li><button id="pasang" type="button" hidden>Pasang aplikasi</button></li>
+        </ul>
+      </div>
+    </footer>
+    <dialog id="panel-info" aria-labelledby="judul-info">
+      <div class="kepala-dialog"><h2 id="judul-info">Pemberitahuan</h2><button class="tombol-ikon" type="button" data-tutup aria-label="Tutup"><Ikon nama="x" /></button></div>
+      <div id="daftar-info"><p class="redup">Belum ada pemberitahuan.</p></div>
+      <button class="tombol" id="periksa-info" type="button"><Ikon nama="refresh-cw" ukuran={16} />Periksa sekarang</button>
+    </dialog>
+    <aside id="ajakan" hidden aria-label="Ajakan mendukung">
+      <p><strong>Pustaka ini membantu?</strong> Dukunganmu menjaga situs ini tetap gratis dan tanpa iklan.</p>
+      <div><a class="tombol utama" href={`${b}tentang/#dukung`} data-pilih="tidak">Dukung</a><button class="tombol" type="button" data-pilih="nanti">Nanti saja</button><button class="tombol polos" type="button" data-pilih="tidak">Jangan tampilkan lagi</button></div>
+    </aside>
+    <script>import '../scripts/umum.js';</script>
+  </body>
+</html>

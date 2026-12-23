@@ -1,0 +1,28 @@
+{
+  "id": "pecahan-kertas-lipat",
+  "judul": "Pecahan Senilai dari Kertas Lipat",
+  "rak": "ide",
+  "deskripsi": "Siswa melipat dan mengarsir kertas untuk melihat sendiri bahwa 1/2 sama dengan 2/4.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menjelaskan pecahan senilai dengan benda nyata.",
+    "durasi": "35 menit",
+    "alat": "Kertas berukuran sama dan pensil warna",
+    "langkah": "Setiap siswa melipat kertas menjadi dua bagian sama besar dan mengarsir satu bagian.\nTanyakan berapa bagian yang diarsir, lalu tulis pecahannya.\nLipat sekali lagi, buka, dan hitung kembali bagiannya.\nSiswa membandingkan luas arsiran sebelum dan sesudah dilipat.\nMinta siswa menemukan pecahan senilai berikutnya dan menjelaskan polanya."
+  }
+}

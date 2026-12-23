@@ -1,0 +1,37 @@
+---
+import info from '../../meta/info.json';
+import Ikon from '../components/Ikon.astro';
+import Lambang from '../components/Lambang.astro';
+import Dasar from '../layouts/Dasar.astro';
+import { pendukung, penyumbang } from '../lib/data.mjs';
+import situs from '../situs.mjs';
+const { donation: d } = info;
+const lain = [['Trakteer', d.trakteer], ['GitHub Sponsors', d.github]].filter(([, url]) => url);
+---
+<Dasar judul="Tentang">
+  <article class="wadah sempit">
+    <Lambang ukuran={72} />
+    <h1>Tentang {situs.nama}</h1>
+    <p class="pengantar">Tempat guru SD, MI, SDIT, SDIP, dan diniyah saling berbagi bahan mengajar.</p>
+    <div class="prosa">
+      <p>Pustaka ini hanya menyimpan link dan penjelasan. Berkasnya tetap di Google Drive atau situs pemiliknya. Setiap kiriman diperiksa pengelola sebelum tampil.</p>
+      <p>Situs ini tidak melacak pengunjung. Favorit disimpan di perangkatmu sendiri.</p>
+    </div>
+    <section id="pembuat" class="pembuat"><h2>Pembuat</h2><p><strong>{situs.pembuat}</strong><span>{situs.brand}</span></p><p>{situs.atribusi}. Web app ini dirancang dan dikelola oleh seorang guru sekolah dasar.</p><a class="tautan-ikon" href={situs.github}><Ikon nama="code" ukuran={16} />{situs.github.replace('https://', '')}</a></section>
+    <section id="dukung" class="dukung">
+      <div><h2>Dukung pengembang</h2><p>{d.message}</p><p>Semua bahan tetap terbuka, dengan atau tanpa dukungan.</p>
+        <a class="tombol utama besar" href={d.saweria || situs.saweria} target="_blank" rel="noopener"><Ikon nama="coffee" ukuran={18} />Dukung lewat Saweria</a>
+        {lain.map(([nama, url]) => <a class="tombol besar" href={url} target="_blank" rel="noopener">{nama}</a>)}
+      </div>
+      <img src={`${situs.dasar}qr-saweria.png`} width="656" height="656" alt="Kode QR menuju halaman Saweria" loading="lazy" />
+    </section>
+    <section class="prosa">
+      <h2>Para pendukung</h2>
+      {pendukung.length ? <ul class="nama-nama">{pendukung.map((p) => <li><strong>{p.nama}</strong>{p.pesan && <span>{p.pesan}</span>}</li>)}</ul> : <p>Belum ada nama di sini. Pendukung yang berkenan disebut namanya akan dicantumkan di bagian ini.</p>}
+      <h2>Para penyumbang bahan</h2>
+      <ul class="nama-nama">{penyumbang.map((p) => <li><strong>{p.nama}</strong><span>{p.jumlah} bahan</span></li>)}</ul>
+      <h2>Lisensi</h2>
+      <p>Kode berlisensi <a href={`${situs.github}/blob/main/LICENSE`}>GPL-3.0-or-later</a> dengan <a href={`${situs.github}/blob/main/NOTICE`}>ketentuan atribusi</a>. Teks kartu berlisensi <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.id">CC BY-SA 4.0</a>. Berkas yang ditautkan tetap milik pembuatnya. Ikon berasal dari <a href="https://lucide.dev">Lucide</a>.</p>
+    </section>
+  </article>
+</Dasar>

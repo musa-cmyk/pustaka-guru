@@ -1,0 +1,31 @@
+{
+  "id": "pasar-kelas",
+  "judul": "Pasar Kelas",
+  "rak": "ide",
+  "deskripsi": "Jual beli dengan uang mainan untuk berlatih berhitung, menawar dengan sopan, dan berkata jujur.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "matematika",
+    "pancasila"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menghitung harga dan kembalian dalam situasi nyata.",
+    "durasi": "2 × 35 menit",
+    "alat": "Uang mainan, label harga, dan barang di kelas",
+    "langkah": "Setengah kelas menjadi penjual, setengahnya menjadi pembeli.\nPenjual menata barang dan memasang harga.\nPembeli mendapat uang yang sama dan daftar belanja.\nSetiap transaksi dicatat: harga, uang yang dibayar, dan kembalian.\nTukar peran, lalu bahas kesalahan hitung yang ditemukan."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "quran-kemenag",
+  "judul": "Qur'an Kemenag",
+  "rak": "ppt",
+  "deskripsi": "Mushaf digital resmi Kementerian Agama, lengkap dengan terjemah, tafsir, dan murattal. Bisa ditampilkan di proyektor saat tahsin.",
+  "link": "https://quran.kemenag.go.id/",
+  "untuk": [
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "quran",
+    "tahfiz"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Situs web dan aplikasi",
+    "edit": "Hanya bisa dilihat"
+  },
+  "sumber": "Lajnah Pentashihan Mushaf Al-Qur'an, Kementerian Agama RI"
+}

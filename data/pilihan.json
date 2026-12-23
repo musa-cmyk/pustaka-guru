@@ -1,0 +1,71 @@
+{
+  "rak": [
+    { "id": "administrasi", "nama": "Administrasi", "ikon": "folder-open", "arti": "Modul ajar, jurnal, daftar nilai, dan rapor", "rinci": [
+      { "id": "jenis", "label": "Jenis administrasi", "wajib": true, "pilihan": ["Modul ajar/RPP", "Jurnal mengajar", "Daftar nilai", "Rapor", "Buku dan perangkat ajar", "Lainnya"] },
+      { "id": "format", "label": "Format berkas", "wajib": true },
+      { "id": "tahun", "label": "Tahun ajaran atau kurikulum" }
+    ] },
+    { "id": "game", "nama": "Game Kelas", "ikon": "dices", "arti": "Permainan digital dan tanpa gawai", "rinci": [
+      { "id": "durasi", "label": "Durasi", "wajib": true },
+      { "id": "pemain", "label": "Jumlah pemain" },
+      { "id": "alat", "label": "Alat dan bahan" },
+      { "id": "kebutuhan", "label": "Kebutuhan perangkat", "wajib": true, "pilihan": ["Tanpa gawai", "Cukup satu proyektor", "Perlu internet", "Perlu gawai siswa"] },
+      { "id": "langkah", "label": "Cara main, satu langkah per baris", "wajib": true, "panjang": true }
+    ] },
+    { "id": "ppt", "nama": "PPT & Media", "ikon": "presentation", "arti": "Slide, video, gambar, dan simulasi", "rinci": [
+      { "id": "format", "label": "Format berkas", "wajib": true },
+      { "id": "ukuran", "label": "Perkiraan ukuran berkas" },
+      { "id": "edit", "label": "Bisa diedit?", "pilihan": ["Bisa diedit", "Hanya bisa dilihat"] }
+    ] },
+    { "id": "ide", "nama": "Ide Mengajar", "ikon": "lightbulb", "arti": "Kegiatan yang bisa langsung dicoba", "rinci": [
+      { "id": "tujuan", "label": "Tujuan kegiatan", "wajib": true, "panjang": true },
+      { "id": "durasi", "label": "Durasi", "wajib": true },
+      { "id": "alat", "label": "Alat dan bahan" },
+      { "id": "langkah", "label": "Langkah kegiatan, satu langkah per baris", "wajib": true, "panjang": true }
+    ] },
+    { "id": "artikel", "nama": "Artikel & Jurnal", "ikon": "book-open-text", "arti": "Bacaan untuk menambah wawasan", "rinci": [
+      { "id": "jenis", "label": "Jenis bacaan", "wajib": true, "pilihan": ["Jurnal ilmiah", "Artikel populer", "Buku atau panduan"] },
+      { "id": "penulis", "label": "Penulis", "wajib": true },
+      { "id": "terbitan", "label": "Nama jurnal atau situs", "wajib": true },
+      { "id": "tahun", "label": "Tahun terbit" },
+      { "id": "doi", "label": "DOI" },
+      { "id": "terapan", "label": "Yang bisa dicoba di kelas", "wajib": true, "panjang": true }
+    ] }
+  ],
+  "untuk": [
+    { "id": "sd", "nama": "SD" },
+    { "id": "mi", "nama": "MI" },
+    { "id": "sdit", "nama": "SDIT/SDIP" },
+    { "id": "diniyah", "nama": "Diniyah" }
+  ],
+  "tingkat": [
+    { "id": "1", "nama": "Kelas 1" },
+    { "id": "2", "nama": "Kelas 2" },
+    { "id": "3", "nama": "Kelas 3" },
+    { "id": "4", "nama": "Kelas 4" },
+    { "id": "5", "nama": "Kelas 5" },
+    { "id": "6", "nama": "Kelas 6" },
+    { "id": "awal", "nama": "Diniyah Awaliyah" },
+    { "id": "menengah", "nama": "Diniyah Wustha" },
+    { "id": "lanjut", "nama": "Diniyah Ulya" }
+  ],
+  "mapel": [
+    { "id": "indonesia", "nama": "Bahasa Indonesia" },
+    { "id": "matematika", "nama": "Matematika" },
+    { "id": "ipas", "nama": "IPAS" },
+    { "id": "pancasila", "nama": "Pendidikan Pancasila" },
+    { "id": "seni", "nama": "Seni" },
+    { "id": "pjok", "nama": "PJOK" },
+    { "id": "inggris", "nama": "Bahasa Inggris" },
+    { "id": "tik", "nama": "TIK" },
+    { "id": "daerah", "nama": "Bahasa Daerah" },
+    { "id": "lintas", "nama": "Lintas mapel" },
+    { "id": "quran", "nama": "Al-Qur'an/Tahsin", "agama": true },
+    { "id": "tahfiz", "nama": "Tahfiz", "agama": true },
+    { "id": "hadis", "nama": "Hadis", "agama": true },
+    { "id": "akidah", "nama": "Akidah Akhlak", "agama": true },
+    { "id": "fiqih", "nama": "Fiqih", "agama": true },
+    { "id": "ski", "nama": "SKI", "agama": true },
+    { "id": "arab", "nama": "Bahasa Arab", "diniyah": true }
+  ]
+}

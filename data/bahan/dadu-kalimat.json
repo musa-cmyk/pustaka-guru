@@ -1,0 +1,30 @@
+{
+  "id": "dadu-kalimat",
+  "judul": "Dadu Kalimat",
+  "rak": "game",
+  "deskripsi": "Lempar dadu untuk menentukan siapa, melakukan apa, dan di mana. Hasilnya dirangkai menjadi kalimat yang sering lucu.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15–20 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Satu dadu dan daftar kata untuk tiap kelompok",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Buat tiga daftar bernomor 1–6: pelaku, kegiatan, dan tempat.\nSiswa melempar dadu tiga kali dan mencatat katanya.\nKelompok merangkai katanya menjadi kalimat lengkap dengan huruf besar dan tanda baca yang benar.\nPilih satu kalimat, lalu lanjutkan menjadi paragraf pendek."
+  }
+}

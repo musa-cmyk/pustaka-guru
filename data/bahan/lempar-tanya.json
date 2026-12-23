@@ -1,0 +1,27 @@
+{
+  "id": "lempar-tanya",
+  "judul": "Lempar Tanya",
+  "rak": "game",
+  "deskripsi": "Bola kertas berisi pertanyaan dilempar, dibuka, lalu dijawab. Satu cara santai untuk mengulang materi sebelum ulangan.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kertas bekas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Setiap siswa menulis satu pertanyaan tentang materi, lalu meremas kertasnya menjadi bola.\nSaat guru memberi aba-aba, semua bola dilempar pelan ke tengah kelas.\nSetiap siswa mengambil satu bola yang bukan miliknya.\nSiswa membaca pertanyaan dan menjawabnya. Teman boleh menambahkan.\nKumpulkan pertanyaan yang belum terjawab untuk dibahas bersama."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "estafet-urutan-wudu",
+  "judul": "Estafet Urutan Wudu",
+  "rak": "game",
+  "deskripsi": "Kelompok berlomba menyusun kartu urutan wudu, lalu memperagakannya. Kesalahan urutan langsung terlihat dan bisa dibahas.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "awal"
+  ],
+  "mapel": [
+    "fiqih"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 5–6 siswa",
+    "alat": "Kartu bergambar atau bertulisan langkah wudu",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Letakkan kartu yang sudah diacak di depan tiap barisan.\nSatu siswa maju, mengambil satu kartu, lalu menempelkannya sesuai urutan.\nSiswa berikutnya maju setelah temannya kembali.\nKelompok yang selesai memperagakan urutannya tanpa air.\nGuru membetulkan urutan dan menjelaskan bagian yang wajib dan yang sunnah sesuai kitab fiqih yang dipakai."
+  },
+  "sumber": "QS. Al-Ma'idah ayat 6"
+}

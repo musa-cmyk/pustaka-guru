@@ -1,0 +1,28 @@
+{
+  "id": "buku-pai-bahasa-arab-kemenag",
+  "judul": "Buku PAI dan Bahasa Arab Madrasah",
+  "rak": "administrasi",
+  "deskripsi": "Buku teks utama Kemenag untuk Al-Qur'an Hadis, Akidah Akhlak, Fikih, SKI, dan Bahasa Arab.",
+  "link": "https://kemenag.go.id/informasi/buku-teks-utama-btu-mata-pelajaran-pai-dan-bahasa-arab-pada-mi-mts-dan-ma",
+  "untuk": [
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "quran",
+    "hadis",
+    "akidah",
+    "fiqih",
+    "ski",
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "jenis": "Buku dan perangkat ajar",
+    "format": "Halaman unduhan resmi"
+  }
+}

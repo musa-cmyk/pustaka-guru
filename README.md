@@ -1,0 +1,100 @@
+# Pustaka Guru
+
+**Bahan mengajar untuk guru SD, MI, SDIT, dan diniyah, diisi bersama oleh sesama guru.**
+
+Buka: **https://musa-cmyk.github.io/pustaka-guru/**
+
+Dibuat oleh **musa-cmyk · Ruang Digital** · [Dukung pengembangan](https://saweria.co/pixeldev) · Lisensi [GPL-3.0-or-later + NOTICE](#lisensi)
+
+Pustaka ini hanya menyimpan link dan penjelasan. Berkas tetap di Google Drive atau situs pemiliknya.
+
+## Memasang (sekali saja, di laptop)
+
+### 1. Situs
+
+1. **Settings → Pages → Source**: pilih **GitHub Actions**.
+2. **Actions → Terbitkan situs → Run workflow**.
+
+### 2. Token GitHub
+
+1. Buka [halaman fine-grained token](https://github.com/settings/personal-access-tokens/new).
+2. **Repository access → Only select repositories**: pilih `pustaka-guru` saja.
+3. **Permissions → Contents**: **Read and write**.
+4. Tentukan masa berlaku, buat, lalu salin tokennya. Jangan bagikan ke siapa pun.
+
+### 3. Formulir
+
+Pakai akun Google khusus pustaka supaya tidak tercampur dengan Drive pribadi.
+
+1. Buat Google Sheet baru, lalu buka **Ekstensi → Apps Script**.
+2. Hapus isi yang ada, tempel seluruh isi [`apps-script/Kode.gs`](apps-script/Kode.gs), lalu simpan.
+3. Muat ulang Sheet. Menu **Pustaka Guru** muncul.
+4. Pilih **1. Isi token GitHub**. Google meminta izin satu kali; setujui dengan akun tadi.
+5. Pilih **2. Siapkan formulir**. Tiga formulir, lembar kerja, dan jadwalnya dibuat otomatis.
+6. Buka tab `Lembar1/Sheet1` dan hapus bila tidak dipakai. Jangan bagikan Sheet ini, karena memuat email penyumbang.
+
+Tombol di situs aktif beberapa menit kemudian. Coba kirim satu bahan sendiri untuk memastikan.
+
+## Memeriksa kiriman
+
+Email masuk setiap ada kiriman yang lolos pemeriksaan awal. Buka Sheet dari HP atau laptop, lihat link-nya, lalu isi kolom **Keputusan**.
+
+| Lembar | Keputusan | Akibatnya |
+|---|---|---|
+| Kiriman | Setuju | Tampil di situs, penyumbang diberi tahu |
+| Kiriman | Perbaiki | Penyumbang menerima catatanmu dan link untuk memperbaiki |
+| Kiriman | Tolak | Tidak ditampilkan, penyumbang diberi tahu |
+| Kiriman | Sembunyikan | Diturunkan dari situs |
+| Percobaan | Setuju / Tolak | Catatan "sudah coba" tampil atau tidak |
+| Pesan | Selesai / Sembunyikan bahan | Menutup laporan, atau menurunkan bahannya |
+
+- Isi **Catatan untuk pengirim** sebelum memilih keputusan.
+- Kolom **Judul** dan **Deskripsi** boleh dirapikan sebelum memilih Setuju.
+- Kolom **Keadaan** menunjukkan hasilnya. Yang gagal dicoba lagi setiap jam.
+- **Sembunyikan** membuang isi bahan dari situs dan berkas terbaru, tetapi versi lamanya masih ada di riwayat Git. Untuk data siswa, minta juga penyumbang mengunci berkasnya.
+
+Sebelum menyetujui, buka berkasnya dan pastikan tidak ada nama, foto, atau nilai siswa, bukan bajakan, dan sumber materi agamanya tepat.
+
+## Mengubah isi
+
+| Yang diubah | Tempatnya |
+|---|---|
+| Bahan | `data/bahan/<kode>.json` |
+| Pilihan rak, sekolah, tingkat, mapel | `data/pilihan.json`, lalu `npm run skrip`, tempel ulang `Kode.gs`, dan sesuaikan pilihan di Google Form |
+| Nama pendukung | `data/pendukung.json`, misalnya `[{ "nama": "Hamba Allah", "pesan": "Semoga berkah" }]` |
+| Pengumuman lonceng dan link donasi | `meta/info.json` |
+| Nama, alamat, atribusi | `src/situs.mjs` |
+
+Bahan dari kiriman sebaiknya diubah lewat Sheet, karena persetujuan berikutnya menimpa berkasnya.
+
+Pengumuman butuh `id` unik, `type` (`info`, `update`, atau `penting`), `title`, `body`, dan `date`; `url` dan `pinned` opsional. Tipe `penting` terbuka sekali secara otomatis.
+
+## Pemeriksaan link
+
+Setiap malam sepertujuh link diperiksa, jadi semuanya mendapat giliran seminggu sekali. Link yang gagal dua kali diberi tanda dan penyumbangnya dikabari. Kalau empat minggu kemudian masih gagal, bahannya disembunyikan sampai link-nya hidup lagi. Situs yang menolak robot tidak dihitung gagal.
+
+## Menjalankan di komputer
+
+```
+npm install
+npm run dev
+npm test
+```
+
+Ikon dibuat dari `src/components/Lambang.astro` dengan `npm run ikon`.
+
+## Dukung Proyek Ini
+
+Gratis, tanpa iklan, dan open source. Kalau terbantu, dukung lewat [Saweria](https://saweria.co/pixeldev).
+
+## Lisensi
+
+Kode: **GPL-3.0-or-later** ([LICENSE](LICENSE)) dengan ketentuan atribusi di [NOTICE](NOTICE). Teks kartu: **CC BY-SA 4.0**. Berkas yang ditautkan tetap milik pembuatnya.
+
+| Komponen | Lisensi |
+|---|---|
+| Astro | MIT |
+| satori (gambar pratinjau tautan) | MPL-2.0 |
+| Lucide (ikon) | ISC |
+| Plus Jakarta Sans, Noto Naskh Arabic | OFL-1.1 |
+| sharp (ikon dan gambar pratinjau) | Apache-2.0 |

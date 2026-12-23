@@ -1,0 +1,23 @@
+{
+  "id": "ruang-gtk",
+  "judul": "Ruang GTK",
+  "rak": "administrasi",
+  "deskripsi": "Layanan resmi Kemendikdasmen berisi perangkat ajar, capaian pembelajaran, alur tujuan pembelajaran, dan asesmen murid.",
+  "link": "https://guru.kemendikdasmen.go.id/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "jenis": "Buku dan perangkat ajar",
+    "format": "Situs web, sebagian perlu akun belajar.id"
+  }
+}

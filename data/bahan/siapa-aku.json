@@ -1,0 +1,32 @@
+{
+  "id": "siapa-aku",
+  "judul": "Siapa Aku?",
+  "rak": "game",
+  "deskripsi": "Siswa menebak benda atau makhluk hidup dari pertanyaan ya dan tidak. Bagus untuk mengulang ciri-ciri di IPAS.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ipas",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Berpasangan atau seluruh kelas",
+    "alat": "Kertas kecil dan selotip",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tulis satu nama di setiap kertas, misalnya katak, akar, atau penguapan.\nTempel di punggung siswa tanpa memberi tahu isinya.\nSiswa berkeliling dan mengajukan pertanyaan yang hanya boleh dijawab ya atau tidak.\nSetiap teman hanya boleh ditanya satu kali.\nSiswa yang sudah menebak menyebutkan dua ciri yang membantunya."
+  }
+}

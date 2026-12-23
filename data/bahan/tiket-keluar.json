@@ -1,0 +1,26 @@
+{
+  "id": "tiket-keluar",
+  "judul": "Tiket Keluar Kelas",
+  "rak": "ide",
+  "deskripsi": "Satu pertanyaan singkat sebelum pulang untuk mengetahui siapa yang belum paham hari itu.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Mengetahui pemahaman setiap siswa tanpa ulangan.",
+    "durasi": "5 menit terakhir",
+    "alat": "Kertas kecil",
+    "langkah": "Bagikan kertas kecil lima menit sebelum pelajaran selesai.\nSiswa menulis satu hal yang dipahami dan satu hal yang masih membingungkan.\nKertas diserahkan di pintu saat keluar.\nKelompokkan menjadi tiga: paham, hampir, dan belum.\nBuka pelajaran berikutnya dengan membahas kebingungan yang paling sering muncul."
+  }
+}

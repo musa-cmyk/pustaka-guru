@@ -1,0 +1,34 @@
+{
+  "id": "bisik-berantai",
+  "judul": "Bisik Berantai",
+  "rak": "game",
+  "deskripsi": "Pesan dibisikkan dari siswa pertama sampai terakhir, lalu dibandingkan dengan aslinya. Cocok untuk melatih menyimak.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit",
+    "diniyah"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "indonesia",
+    "inggris",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Kelompok 6–8 siswa",
+    "alat": "Kartu berisi satu kalimat untuk tiap kelompok",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bagi kelas menjadi barisan berisi 6–8 siswa.\nSiswa paling depan membaca kartu, lalu mengembalikannya.\nKalimat dibisikkan satu kali saja ke teman di belakangnya.\nSiswa terakhir menulis kalimat yang didengarnya di papan tulis.\nBandingkan dengan kartu asli, lalu bahas kata yang berubah."
+  }
+}

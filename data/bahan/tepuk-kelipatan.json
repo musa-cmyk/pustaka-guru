@@ -1,0 +1,30 @@
+{
+  "id": "tepuk-kelipatan",
+  "judul": "Tepuk Kelipatan",
+  "rak": "game",
+  "deskripsi": "Berhitung bergiliran, tetapi setiap kelipatan diganti tepuk tangan. Melatih kelipatan sambil membangunkan kelas yang mulai mengantuk.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "5–10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siswa berdiri melingkar. Guru menentukan satu bilangan, misalnya 3.\nSiswa berhitung bergiliran mulai dari 1.\nSiswa yang mendapat kelipatan 3 bertepuk tangan dan tidak menyebut angkanya.\nYang keliru duduk dan menjadi juri untuk putaran berikutnya.\nNaikkan tantangan dengan dua bilangan sekaligus, misalnya 3 dan 4. Kelipatan persekutuan bertepuk dua kali."
+  }
+}
