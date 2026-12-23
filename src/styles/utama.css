@@ -18,6 +18,18 @@ button { cursor: pointer; }
 .redup { color: var(--redup); }
 .lompat { position: absolute; left: -999px; } .lompat:focus { left: 1rem; top: 1rem; z-index: 9; background: var(--muka); padding: .5rem 1rem; }
 
+/* Animasi pembuka: bahan yang berserakan masuk ke map, lalu tirai hijaunya terangkat. Penutupnya murni CSS, jadi tirai tetap hilang walau skrip gagal. */
+#pembuka { display: none; } :root[data-pembuka] #pembuka { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #134235; box-shadow: 0 .75rem 0 #8FCFB0; color: #fff; text-align: center; touch-action: none; user-select: none; animation: pembuka-naik .55s cubic-bezier(.7, 0, .25, 1) 2.45s both; } :root[data-pembuka='tutup'] #pembuka { animation-name: pembuka-tutup; animation-duration: .35s; animation-delay: 0s; }
+#pembuka svg { width: min(92vw, 27rem); height: auto; overflow: visible; } #pembuka p { display: grid; gap: .35rem; margin-top: -2.25rem; animation: pembuka-nama .5s cubic-bezier(.2, .8, .3, 1) 1.5s both; } #pembuka strong { font-size: 2.4rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.1; } #pembuka span { color: #CFE1D8; }
+#pembuka .benda { animation: pembuka-muncul .4s cubic-bezier(.3, 1.5, .5, 1) calc(var(--i) * .05s) both, pembuka-masuk .55s cubic-bezier(.5, 0, .6, 1) calc(.6s + var(--i) * .15s) forwards; } #pembuka .kertas { animation: pembuka-kertas .4s cubic-bezier(.3, 1.4, .5, 1) 1.6s both; } #pembuka .map-depan { transform-box: fill-box; transform-origin: 50% 100%; animation: pembuka-tepuk .15s ease-out 1.05s 5 both; }
+@keyframes pembuka-muncul { from { transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0); } to { transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
+@keyframes pembuka-masuk { from { transform: translate(var(--x), var(--y)) rotate(var(--r)); } 60% { transform: translate(0, -13px) rotate(0) scale(.95); } to { transform: translate(0, 34px) scale(.8); } }
+@keyframes pembuka-tepuk { 40% { transform: scaleY(.9); } }
+@keyframes pembuka-kertas { from { transform: translateY(26px); } to { transform: none; } }
+@keyframes pembuka-nama { from { opacity: 0; transform: translateY(.9rem); } to { opacity: 1; transform: none; } }
+@keyframes pembuka-naik { to { transform: translateY(-103%); visibility: hidden; } }
+@keyframes pembuka-tutup { to { transform: translateY(-103%); visibility: hidden; } }
+
 /* Kepala hijau: di beranda memuat pencarian dan tab rak */
 .kepala { background: var(--hijau); color: #fff; }
 .atas { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; }
@@ -80,4 +92,4 @@ dialog { width: min(100% - 2rem, 28rem); max-height: 80dvh; margin: 5rem auto au
   .daftar-baru li:nth-child(n+4) { display: none; } .detail .tombol-tombol .tombol { flex: 1 0 auto; } .detail .tombol-tombol .utama { flex: 1 0 100%; } .tab-tab button { padding-inline: .85rem; } .dukung { grid-template-columns: 1fr; padding: 1.5rem; } .dukung img { max-width: 11rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
-@media print { .kepala, .bawah, .tombol-tombol, .keterangan > p, .kembali, .tautan-ikon { display: none; } body { background: #fff; color: #000; } }
+@media print { #pembuka, .kepala, .bawah, .tombol-tombol, .keterangan > p, .kembali, .tautan-ikon { display: none; } body { background: #fff; color: #000; } }

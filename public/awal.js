@@ -1,4 +1,4 @@
-/** Dijalankan sebelum halaman digambar, supaya tema tidak berkedip. */
+/** Dijalankan sebelum halaman digambar: tema supaya tidak berkedip, dan animasi pembuka sekali setiap situs dibuka. */
 (() => {
   const akar = document.documentElement;
   const baca = (k) => { try { return JSON.parse(localStorage.getItem(`pustaka-guru:${k}`)); } catch { return null; } };
@@ -12,4 +12,22 @@
   gelap.addEventListener('change', pasang);
   addEventListener('storage', pasang);
   addEventListener('tema', pasang);
+
+  // Animasi pembuka. Tidak diputar saat pindah halaman, atau bila perangkat meminta gerakan dikurangi.
+  let pernah = true;
+  try { pernah = sessionStorage.getItem('pustaka-guru:pembuka') === '1'; sessionStorage.setItem('pustaka-guru:pembuka', '1'); } catch { /* penyimpanan dimatikan: lewati saja */ }
+  if (pernah || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  akar.dataset.pembuka = 'main';
+  const lewati = () => { if (akar.dataset.pembuka) akar.dataset.pembuka = 'tutup'; };
+  const selesai = (e) => {
+    if (e.target.id !== 'pembuka') return;
+    delete akar.dataset.pembuka;
+    document.removeEventListener('animationend', selesai);
+    removeEventListener('pointerdown', lewati);
+    removeEventListener('keydown', lewati);
+    dispatchEvent(new Event('pembuka-selesai'));
+  };
+  document.addEventListener('animationend', selesai);
+  addEventListener('pointerdown', lewati);
+  addEventListener('keydown', lewati);
 })();

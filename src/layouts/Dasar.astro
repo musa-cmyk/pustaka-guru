@@ -3,6 +3,7 @@ import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '@fontsource/noto-naskh-arabic/arabic-500.css';
 import '../styles/utama.css';
 import Ikon from '../components/Ikon.astro';
+import Pembuka from '../components/Pembuka.astro';
 import Lambang from '../components/Lambang.astro';
 import { alamatForm } from '../lib/data.mjs';
 import situs from '../situs.mjs';
@@ -38,6 +39,7 @@ const alamat = new URL(Astro.url.pathname, situs.asal);
     <link rel="manifest" href={`${b}manifest.webmanifest`} />
   </head>
   <body data-dasar={b} data-ajakan={situs.ajakanSetelah} class:list={{ beranda }}>
+    <Pembuka />
     <a class="lompat" href="#isi">Langsung ke isi</a>
     <div class="kepala">
       <header class="atas wadah">

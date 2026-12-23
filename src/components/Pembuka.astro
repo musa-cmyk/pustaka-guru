@@ -1,0 +1,29 @@
+---
+import situs from '../situs.mjs';
+// Kelima benda mewakili kelima rak. Letak awal: geser x, geser y, putar (satuan viewBox).
+const benda = [
+  { nama: 'lembar', x: -38, y: -20, r: -14, urut: 0 },
+  { nama: 'dadu', x: 34, y: -30, r: 18, urut: 1 },
+  { nama: 'slide', x: 39, y: 12, r: 9, urut: 2 },
+  { nama: 'catatan', x: -37, y: 21, r: 11, urut: 3 },
+  { nama: 'buku', x: -3, y: -39, r: -7, urut: 4 },
+];
+---
+<div id="pembuka" aria-hidden="true">
+  <svg viewBox="-24 -26 112 100">
+    <defs><clipPath id="dalam-map"><path d="M-60-80H124V90H57V40H54V49H10V40H7V90H-60z" /></clipPath></defs>
+    <path class="map-belakang" d="M12 19.5a3.5 3.5 0 0 1 3.5-3.5h11.2c1.1 0 2.1.5 2.8 1.4l2.6 3.6h16.4a3.5 3.5 0 0 1 3.5 3.5V44H12z" fill="#F6A13A" />
+    <g clip-path="url(#dalam-map)">
+      <g class="kertas"><rect x="17" y="24.5" width="30" height="24.5" rx="2" fill="#fff" /><path d="M22 30h20M22 35h13" stroke="#134235" stroke-width="2.6" stroke-linecap="round" /></g>
+      {benda.map((b) => <g transform="translate(32 28)"><g class="benda" style={`--x:${b.x}px;--y:${b.y}px;--r:${b.r}deg;--i:${b.urut}`}>
+        {b.nama === 'lembar' && <><rect x="-8" y="-10.5" width="16" height="21" rx="1.6" fill="#fff" /><path d="M-4.5-6h9M-4.5-1.5h9M-4.5 3h5" stroke="#134235" stroke-width="1.7" stroke-linecap="round" /><path d="m1.5 6 1.5 1.5L6 4.5" fill="none" stroke="#E98D1E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></>}
+        {b.nama === 'dadu' && <><rect x="-7.5" y="-7.5" width="15" height="15" rx="3.6" fill="#fff" /><g fill="#134235"><circle cx="-3.6" cy="-3.6" r="1.5" /><circle cx="3.6" cy="-3.6" r="1.5" /><circle r="1.5" fill="#E98D1E" /><circle cx="-3.6" cy="3.6" r="1.5" /><circle cx="3.6" cy="3.6" r="1.5" /></g></>}
+        {b.nama === 'slide' && <><rect x="-10.5" y="-7.5" width="21" height="15" rx="1.8" fill="#FFE2B5" /><path d="M-6 4V0M-1.5 4v-7M3 4v-4.5M7 4v-8" stroke="#134235" stroke-width="2.2" stroke-linecap="round" /></>}
+        {b.nama === 'catatan' && <><path d="M-8-8H8V4L4 8H-8z" fill="#8FCFB0" /><path d="M8 4H4v4z" fill="#5FA886" /><path d="M-2 2.4c0-1.4-2-2-2-4.4a4 4 0 0 1 8 0c0 2.4-2 3-2 4.4zM-1.4 5h2.8" fill="none" stroke="#134235" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></>}
+        {b.nama === 'buku' && <><path d="M0-5.5C-3-7.6-7-8-11-7.4V6c4-.6 8-.2 11 1.9C3 5.8 7 5.4 11 6V-7.4C7-8 3-7.6 0-5.5z" fill="#fff" /><path d="M0-5.5V7.9" stroke="#134235" stroke-width="1.4" /><path d="M4.5-7.6h3.6v7L6.3-2 4.5-.6z" fill="#F6A13A" /><path d="M-7.8-3.4c1.7 0 3.3.2 4.8.8M-7.8.3c1.7 0 3.3.2 4.8.8" fill="none" stroke="#134235" stroke-width="1.3" stroke-linecap="round" /></>}
+      </g></g>)}
+    </g>
+    <path class="map-depan" d="M9.6 38.5h44.8a2 2 0 0 1 2 2.5l-1.9 7.6a3 3 0 0 1-2.9 2.4H12.4a3 3 0 0 1-2.9-2.4L7.6 41a2 2 0 0 1 2-2.5z" fill="#8FCFB0" />
+  </svg>
+  <p><strong>{situs.nama}</strong><span>by {situs.pembuat} · {situs.brand}</span></p>
+</div>

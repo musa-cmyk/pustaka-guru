@@ -76,6 +76,7 @@ Mapel diniyah hanya mendapat tanda bila bidang pemeriksanya **Guru diniyah**. Ka
 | Templat Excel dan Word | `scripts/buat-templat.py` dan `scripts/buat-modul.cjs`, hasilnya di `public/templat/` |
 | Nama pendukung | `data/pendukung.json`, misalnya `[{ "nama": "Hamba Allah", "pesan": "Semoga berkah" }]` |
 | Pengumuman lonceng dan link donasi | `meta/info.json` |
+| Animasi pembuka | `src/components/Pembuka.astro`; waktunya di `src/styles/utama.css`, pemicunya di `public/awal.js` |
 | Nama, alamat, atribusi | `src/situs.mjs` |
 
 Bahan dari kiriman sebaiknya diubah lewat Sheet, karena persetujuan berikutnya menimpa berkasnya.

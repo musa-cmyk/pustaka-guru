@@ -47,7 +47,10 @@ panel.addEventListener('click', (e) => { if (e.target === panel || e.target.clos
 gambarInfo();
 ambilInfo().then(() => {
   gambarInfo();
-  if (urutkan(info).some((i) => i.type === 'penting' && !simpanan.baca('dibaca', []).includes(i.id))) bukaPanel();
+  if (urutkan(info).some((i) => i.type === 'penting' && !simpanan.baca('dibaca', []).includes(i.id))) {
+    if (document.documentElement.dataset.pembuka) addEventListener('pembuka-selesai', bukaPanel, { once: true });
+    else bukaPanel();
+  }
 });
 
 // Tema
