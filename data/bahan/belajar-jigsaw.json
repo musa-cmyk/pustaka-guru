@@ -1,0 +1,30 @@
+{
+  "id": "belajar-jigsaw",
+  "judul": "Belajar Jigsaw",
+  "rak": "ide",
+  "deskripsi": "Setiap siswa menguasai satu bagian materi, lalu mengajarkannya kepada kelompok asal.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ipas",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa bertanggung jawab atas pemahamannya dan membantu teman.",
+    "durasi": "2 × 35 menit",
+    "alat": "Bacaan yang dibagi empat bagian",
+    "langkah": "Bentuk kelompok asal berisi empat siswa. Setiap siswa mendapat bagian materi berbeda.\nSiswa dengan bagian yang sama berkumpul sebagai kelompok ahli.\nKelompok ahli membaca, berdiskusi, dan menyiapkan penjelasan.\nSiswa kembali ke kelompok asal dan mengajarkan bagiannya.\nTutup dengan kuis singkat yang mencakup semua bagian."
+  }
+}

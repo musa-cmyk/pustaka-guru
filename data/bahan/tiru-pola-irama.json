@@ -1,0 +1,33 @@
+{
+  "id": "tiru-pola-irama",
+  "judul": "Tiru Pola Irama",
+  "rak": "game",
+  "deskripsi": "Guru membuat pola tepukan, siswa menirukan dan mengembangkannya. Bagus juga untuk mengembalikan perhatian kelas.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "seni",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "5 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Guru memperagakan pola pendek, misalnya tepuk tangan dua kali dan tepuk meja satu kali.\nSiswa menirukan bersama.\nPanjangkan polanya sedikit demi sedikit.\nSiswa bergantian menciptakan pola.\nGabungkan dua pola menjadi iringan sederhana."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "algoritma-gosok-gigi",
+  "judul": "Algoritma Menggosok Gigi",
+  "rak": "ide",
+  "deskripsi": "Menyusun langkah kegiatan harian menjadi algoritma dan menguji urutannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "tik",
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memahami algoritma sebagai urutan langkah yang jelas.",
+    "durasi": "30 menit",
+    "alat": "Kertas potong",
+    "langkah": "Siswa menulis langkah menggosok gigi pada potongan kertas.\nAcak dan tukar dengan kelompok lain.\nKelompok menyusun urutannya kembali.\nPeragakan persis sesuai tulisan. Temukan langkah yang terlewat.\nPerbaiki, lalu bandingkan dengan cara komputer menjalankan perintah."
+  }
+}

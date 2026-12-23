@@ -1,0 +1,31 @@
+{
+  "id": "berburu-bangun-datar",
+  "judul": "Berburu Bangun Datar",
+  "rak": "game",
+  "deskripsi": "Siswa mencari bentuk persegi, segitiga, dan lingkaran di sekitar sekolah, lalu mengelompokkannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "25 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Lembar tabel dan pensil",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tentukan batas area dan waktu pencarian.\nKelompok mencari benda yang permukaannya berbentuk bangun datar.\nCatat nama benda, bentuknya, dan jumlah sisinya.\nKembali ke kelas dan bandingkan hasil antarkelompok.\nBahas benda yang bentuknya diperdebatkan."
+  }
+}

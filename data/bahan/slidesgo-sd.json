@@ -1,0 +1,23 @@
+{
+  "id": "slidesgo-sd",
+  "judul": "Slidesgo untuk Sekolah Dasar",
+  "rak": "ppt",
+  "deskripsi": "Templat slide bertema pelajaran SD untuk PowerPoint, Google Slides, dan Canva. Akun gratis dibatasi jumlah unduhannya.",
+  "link": "https://slidesgo.com/elementary",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Slide PowerPoint, Google Slides, dan Canva",
+    "edit": "Bisa diedit"
+  }
+}

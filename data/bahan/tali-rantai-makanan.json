@@ -1,0 +1,29 @@
+{
+  "id": "tali-rantai-makanan",
+  "judul": "Tali Rantai Makanan",
+  "rak": "game",
+  "deskripsi": "Siswa menjadi makhluk hidup yang saling terhubung dengan tali. Saat satu hilang, semua merasakannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "25 menit",
+    "pemain": "10–15 pemain, lainnya mengamati",
+    "alat": "Tali rafia dan kartu nama makhluk hidup",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bagikan kartu: matahari, tumbuhan, dan berbagai hewan.\nSiswa berdiri melingkar. Tali dihubungkan dari yang dimakan ke pemakannya.\nSetelah terbentuk jaring, tanyakan siapa yang bergantung pada tumbuhan.\nSatu makhluk melepas talinya. Yang merasakan talinya kendur mengangkat tangan.\nDiskusikan akibatnya bagi makhluk lain."
+  }
+}

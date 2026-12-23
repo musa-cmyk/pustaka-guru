@@ -1,0 +1,30 @@
+{
+  "id": "puzzle-lambang-sila",
+  "judul": "Puzzle Lambang Sila",
+  "rak": "game",
+  "deskripsi": "Memasangkan lambang, bunyi sila, dan contoh perbuatan dalam satu rangkaian.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "pancasila"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 4–5 siswa",
+    "alat": "Kartu lambang, bunyi sila, dan contoh perbuatan",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Acak lima belas kartu untuk setiap kelompok.\nKelompok memasangkan lambang dengan bunyi silanya.\nTambahkan satu contoh perbuatan untuk setiap sila.\nKelompok berkeliling melihat hasil teman.\nBahas contoh perbuatan yang bisa cocok untuk lebih dari satu sila."
+  }
+}

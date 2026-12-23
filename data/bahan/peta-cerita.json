@@ -1,0 +1,29 @@
+{
+  "id": "peta-cerita",
+  "judul": "Peta Cerita",
+  "rak": "ide",
+  "deskripsi": "Mengurai bacaan menjadi tokoh, latar, masalah, dan penyelesaian dalam satu halaman.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memahami unsur dan alur cerita.",
+    "durasi": "35 menit",
+    "alat": "Lembar peta cerita",
+    "langkah": "Baca cerita pendek bersama.\nBagi kertas menjadi enam kotak: judul, tokoh, latar, awal, masalah, dan akhir.\nIsi dengan kata kunci atau gambar kecil.\nCeritakan kembali kepada teman hanya dengan melihat peta.\nGunakan peta kosong untuk merancang cerita sendiri."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "storyweaver",
+  "judul": "StoryWeaver",
+  "rak": "ppt",
+  "deskripsi": "Buku cerita anak terbuka dalam banyak bahasa dari Pratham Books.",
+  "link": "https://storyweaver.org.in/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "inggris",
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Buku digital di situs web",
+    "edit": "Bisa diedit"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lets-read",
+  "judul": "Let's Read, Buku Cerita Anak",
+  "rak": "ppt",
+  "deskripsi": "Perpustakaan digital dari The Asia Foundation. Buku ceritanya gratis, bisa berganti bahasa, dan dapat diunduh.",
+  "link": "https://www.letsreadasia.org/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "indonesia",
+    "inggris",
+    "daerah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Buku digital di situs dan aplikasi",
+    "edit": "Hanya bisa dilihat"
+  }
+}

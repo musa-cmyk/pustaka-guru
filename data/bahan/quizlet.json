@@ -1,0 +1,31 @@
+{
+  "id": "quizlet",
+  "judul": "Quizlet",
+  "rak": "game",
+  "deskripsi": "Kartu belajar digital yang bisa diubah menjadi permainan beregu. Cocok untuk kosakata.",
+  "link": "https://quizlet.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "inggris",
+    "arab",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu gawai siswa",
+    "langkah": "Buat kumpulan kartu istilah dan artinya.\nSiswa berlatih dengan kartu lebih dulu.\nMainkan Quizlet Live dalam regu.\nPisahkan kata yang masih sering keliru."
+  }
+}

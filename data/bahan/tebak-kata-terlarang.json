@@ -1,0 +1,31 @@
+{
+  "id": "tebak-kata-terlarang",
+  "judul": "Tebak Kata Terlarang",
+  "rak": "game",
+  "deskripsi": "Menjelaskan sebuah kata tanpa menyebut kata kuncinya. Melatih berbicara runtut dan memilih kata.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "indonesia",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Dua kelompok besar",
+    "alat": "Kartu berisi satu kata dan tiga kata terlarang",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Satu siswa mengambil kartu dan membacanya dalam hati.\nIa menjelaskan kata itu tanpa menyebut kata terlarang.\nKelompoknya menebak dalam satu menit.\nKelompok lawan mengawasi kata terlarang.\nPakai istilah dari pelajaran yang sedang dipelajari supaya sekaligus mengulang materi."
+  }
+}

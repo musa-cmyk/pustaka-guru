@@ -1,0 +1,31 @@
+{
+  "id": "lingkaran-berpasangan",
+  "judul": "Lingkaran Berpasangan",
+  "rak": "game",
+  "deskripsi": "Dua lingkaran berputar sehingga setiap siswa berbicara dengan beberapa teman.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas",
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bentuk lingkaran dalam dan luar yang saling berhadapan.\nGuru memberi satu pertanyaan.\nPasangan saling menjawab, masing-masing 30 detik.\nLingkaran luar bergeser satu langkah dan mendapat pertanyaan baru.\nSetelah empat putaran, siswa menyampaikan jawaban menarik dari temannya."
+  }
+}

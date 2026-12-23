@@ -1,0 +1,30 @@
+{
+  "id": "refleksi-lampu-lalu-lintas",
+  "judul": "Refleksi Lampu Lalu Lintas",
+  "rak": "ide",
+  "deskripsi": "Siswa menunjukkan tingkat pemahamannya dengan warna hijau, kuning, atau merah.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Guru mengetahui pemahaman kelas dengan cepat.",
+    "durasi": "3–5 menit",
+    "alat": "Kartu tiga warna",
+    "langkah": "Bagikan tiga kartu warna kepada setiap siswa.\nSetelah penjelasan, siswa mengangkat warna: hijau paham, kuning ragu, merah belum.\nUlangi penjelasan dengan cara lain bila banyak warna kuning atau merah.\nMinta siswa hijau menjelaskan dengan bahasanya sendiri.\nCatat siswa yang perlu didampingi, tanpa mengumumkannya."
+  }
+}

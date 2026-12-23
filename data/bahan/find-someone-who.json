@@ -1,0 +1,30 @@
+{
+  "id": "find-someone-who",
+  "judul": "Find Someone Who",
+  "rak": "game",
+  "deskripsi": "Siswa berkeliling mencari teman yang sesuai dengan pernyataan. Semua siswa berbicara, bukan hanya yang berani.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "inggris"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Lembar berisi 6–8 pernyataan",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siapkan pernyataan, misalnya: likes mango, has a cat, can swim.\nLatih pertanyaannya dulu: Do you like mango?\nSiswa berkeliling dan menulis nama teman yang menjawab yes.\nSatu nama hanya boleh dipakai satu kali.\nSiswa melaporkan dua temuan dengan kalimat lengkap."
+  }
+}

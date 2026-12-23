@@ -1,0 +1,26 @@
+{
+  "id": "satu-hadis-satu-pekan",
+  "judul": "Satu Hadis Satu Pekan",
+  "rak": "ide",
+  "deskripsi": "Satu hadis pendek dihafal bersama dan dipraktikkan selama sepekan.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "hadis",
+    "akidah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menghafal hadis sekaligus mengamalkannya.",
+    "durasi": "5 menit setiap hari",
+    "alat": "Teks hadis di dinding kelas",
+    "langkah": "Senin: baca hadis dan artinya bersama.\nSelasa dan Rabu: ulangi per penggalan.\nKamis: ceritakan contoh pengamalannya.\nJumat: siswa menceritakan perbuatan yang sudah dilakukan.\nMulai dari hadis tentang mencintai saudara seperti mencintai diri sendiri."
+  },
+  "sumber": "HR. Bukhari no. 13 dan Muslim no. 45"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "my-daily-routine",
+  "judul": "My Daily Routine",
+  "rak": "ide",
+  "deskripsi": "Siswa menggambar kegiatan hariannya dan menceritakannya dengan kalimat pendek berbahasa Inggris.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "inggris"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menceritakan rutinitas dengan kalimat sederhana.",
+    "durasi": "2 × 35 menit",
+    "alat": "Kertas dan alat gambar",
+    "langkah": "Kenalkan ungkapan seperti I wake up, I have breakfast, dan I go to school.\nSiswa menggambar enam kegiatan dan menulis jamnya.\nTulis satu kalimat di bawah setiap gambar.\nBerpasangan saling bertanya: What time do you wake up?\nBeberapa siswa bercerita di depan kelas."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "peta-sekolahku",
+  "judul": "Peta Sekolahku",
+  "rak": "ide",
+  "deskripsi": "Menggambar denah sekolah dengan arah mata angin dan simbol.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memahami denah, arah, dan simbol.",
+    "durasi": "2 × 35 menit",
+    "alat": "Kertas, penggaris, kompas atau aplikasi kompas guru",
+    "langkah": "Berkeliling dan catat letak ruang.\nTentukan arah utara dengan kompas.\nGambar denah dan buat simbol untuk setiap ruang.\nTambahkan legenda dan arah mata angin.\nTukar denah, lalu ikuti petunjuk dari teman untuk menemukan satu tempat."
+  }
+}

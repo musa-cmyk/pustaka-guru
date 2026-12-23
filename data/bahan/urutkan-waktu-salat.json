@@ -1,0 +1,30 @@
+{
+  "id": "urutkan-waktu-salat",
+  "judul": "Urutkan Waktu Salat",
+  "rak": "game",
+  "deskripsi": "Menyusun lima waktu salat, jumlah rakaat, dan kegiatan harian yang menyertainya.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "fiqih"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 5 siswa",
+    "alat": "Kartu nama salat, rakaat, dan gambar suasana waktu",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Setiap siswa memegang satu kartu nama salat.\nKelompok berbaris sesuai urutan dari Subuh sampai Isya.\nPasangkan kartu rakaat dan gambar suasananya.\nSiswa menyebutkan kegiatan sebelum atau sesudah setiap waktu.\nBahas cara agar tidak terlambat salat."
+  },
+  "sumber": "QS. An-Nisa ayat 103 (salat sudah ditentukan waktunya); rakaat mengikuti buku fiqih yang dipakai"
+}

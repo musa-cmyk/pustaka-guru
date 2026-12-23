@@ -1,0 +1,34 @@
+{
+  "id": "kotak-kebaikan",
+  "judul": "Kotak Kebaikan",
+  "rak": "ide",
+  "deskripsi": "Siswa menulis kebaikan yang dilakukan temannya, lalu dibacakan di akhir pekan.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "pancasila",
+    "akidah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Membiasakan siswa memperhatikan dan menghargai kebaikan.",
+    "durasi": "5–10 menit setiap Jumat",
+    "alat": "Kotak dan kertas kecil",
+    "langkah": "Sediakan kotak dan kertas di sudut kelas.\nSiswa menulis nama teman dan kebaikannya.\nGuru membaca lebih dulu untuk memastikan isinya pantas.\nBacakan beberapa pada hari Jumat.\nPerhatikan siswa yang belum pernah disebut dan bantu ia mendapat kesempatan."
+  },
+  "sumber": "QS. Al-Ma'idah ayat 2 (saling menolong dalam kebaikan)"
+}

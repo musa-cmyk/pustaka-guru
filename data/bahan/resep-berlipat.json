@@ -1,0 +1,28 @@
+{
+  "id": "resep-berlipat",
+  "judul": "Resep Berlipat",
+  "rak": "ide",
+  "deskripsi": "Mengubah takaran resep untuk jumlah orang yang berbeda. Perbandingan jadi terasa berguna.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memakai perbandingan dalam masalah sehari-hari.",
+    "durasi": "35 menit",
+    "alat": "Resep sederhana",
+    "langkah": "Bagikan resep untuk empat orang.\nTanyakan takaran untuk delapan orang, lalu untuk enam orang.\nKelompok menuliskan caranya, bukan hanya hasilnya.\nBandingkan cara antarkelompok.\nSiswa menyesuaikan resep untuk jumlah anggota keluarganya."
+  }
+}

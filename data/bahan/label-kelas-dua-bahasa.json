@@ -1,0 +1,30 @@
+{
+  "id": "label-kelas-dua-bahasa",
+  "judul": "Label Kelas Dua Bahasa",
+  "rak": "ide",
+  "deskripsi": "Benda di kelas diberi nama Inggris dan Arab supaya siswa melihatnya setiap hari.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "inggris",
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Menambah kosakata lewat lingkungan kelas.",
+    "durasi": "30 menit",
+    "alat": "Kartu label dan selotip",
+    "langkah": "Pilih sepuluh benda di kelas.\nKelompok menulis nama benda dalam kedua bahasa dan memeriksanya di kamus.\nGuru memeriksa ejaan dan harakat sebelum ditempel.\nSetiap pagi, tunjuk tiga benda dan ucapkan bersama.\nGanti labelnya setiap bulan."
+  }
+}

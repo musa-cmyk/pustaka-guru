@@ -1,0 +1,25 @@
+{
+  "id": "learningapps",
+  "judul": "LearningApps",
+  "rak": "game",
+  "deskripsi": "Kumpulan latihan interaktif kecil seperti mencocokkan pasangan dan pilihan ganda.",
+  "link": "https://learningapps.org/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu internet",
+    "langkah": "Cari latihan berdasarkan mapel.\nCoba dulu sebelum dipakai di kelas.\nTampilkan di proyektor atau bagikan link.\nBuat versi sendiri dari latihan yang sudah ada."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "buku-harian-cuaca",
+  "judul": "Buku Harian Cuaca",
+  "rak": "ide",
+  "deskripsi": "Mencatat cuaca setiap hari selama dua pekan lalu mencari polanya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "ipas",
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa mengamati perubahan cuaca dan mencatat data.",
+    "durasi": "5 menit setiap hari",
+    "alat": "Tabel cuaca dan pensil warna",
+    "langkah": "Buat simbol bersama untuk cerah, berawan, hujan, dan berangin.\nCatat cuaca pada jam yang sama setiap hari.\nTambahkan pakaian atau kegiatan yang cocok.\nSetelah dua pekan, hitung jumlah setiap jenis cuaca.\nBuat diagram sederhana dan ceritakan polanya."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "dua-benar-satu-salah",
+  "judul": "Dua Benar, Satu Salah",
+  "rak": "game",
+  "deskripsi": "Menebak mana dari tiga pernyataan yang keliru. Bisa untuk perkenalan atau mengulang materi.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–15 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Kertas dan pensil",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Setiap siswa menulis tiga pernyataan tentang materi: dua benar dan satu salah.\nSiswa membacakannya kepada kelompok.\nTeman menebak pernyataan yang salah dan memperbaikinya.\nKelompok memilih satu yang paling menantang untuk seluruh kelas.\nGuru meluruskan pernyataan yang masih keliru."
+  }
+}

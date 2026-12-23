@@ -1,0 +1,31 @@
+{
+  "id": "gambar-berantai",
+  "judul": "Gambar Berantai",
+  "rak": "game",
+  "deskripsi": "Setiap siswa menambah satu unsur gambar sampai menjadi karya bersama.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "seni"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "20 menit",
+    "pemain": "Kelompok 5 siswa",
+    "alat": "Kertas besar dan alat gambar",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tentukan tema, misalnya pasar atau kebun.\nSiswa pertama menggambar satu unsur selama satu menit.\nKertas berpindah dan siswa berikutnya menambah unsur lain.\nSetelah dua putaran, kelompok memberi judul.\nPajang hasilnya dan minta kelompok lain menebak ceritanya."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "adu-kartu-perkalian",
+  "judul": "Adu Kartu Perkalian",
+  "rak": "game",
+  "deskripsi": "Dua siswa membuka kartu dan berlomba menyebut hasil kalinya. Cara cepat melancarkan perkalian dasar.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Berpasangan",
+    "alat": "Kartu angka 1–10 untuk tiap pasangan",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bagi kartu sama banyak untuk dua siswa.\nKeduanya membuka satu kartu bersamaan.\nYang lebih dulu menyebut hasil kali dengan benar mengambil kedua kartu.\nKalau bersamaan, buka kartu berikutnya.\nSetelah 10 menit, siswa mencatat tiga perkalian yang masih sulit untuk dilatih."
+  }
+}

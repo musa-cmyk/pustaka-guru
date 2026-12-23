@@ -1,0 +1,30 @@
+{
+  "id": "blooket",
+  "judul": "Blooket",
+  "rak": "game",
+  "deskripsi": "Satu kumpulan soal bisa dimainkan dalam banyak jenis permainan.",
+  "link": "https://www.blooket.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu gawai siswa",
+    "langkah": "Buat kumpulan soal atau pakai milik guru lain.\nPilih jenis permainannya.\nSiswa bergabung dengan kode.\nHentikan sejenak untuk membahas soal yang sulit."
+  }
+}

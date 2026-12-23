@@ -1,0 +1,30 @@
+{
+  "id": "alat-musik-barang-bekas",
+  "judul": "Alat Musik dari Barang Bekas",
+  "rak": "ide",
+  "deskripsi": "Membuat marakas atau drum kecil, lalu memainkannya untuk mengiringi lagu.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "seni",
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa mengenal sumber bunyi dan bermain irama bersama.",
+    "durasi": "2 pertemuan",
+    "alat": "Botol, biji-bijian, kaleng tanpa tepi tajam, karet",
+    "langkah": "Pilih alat yang akan dibuat setiap kelompok.\nPeriksa bahan supaya tidak ada tepi tajam.\nRakit dan coba ubah isi atau bahannya. Bandingkan bunyinya.\nLatih satu pola irama sederhana.\nIringi lagu daerah atau lagu yang sudah dikenal siswa."
+  }
+}

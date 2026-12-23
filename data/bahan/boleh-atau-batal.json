@@ -1,0 +1,31 @@
+{
+  "id": "boleh-atau-batal",
+  "judul": "Tetap Sah atau Batal?",
+  "rak": "game",
+  "deskripsi": "Menentukan akibat suatu perbuatan terhadap salat dengan mengangkat kartu warna.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "fiqih"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kartu dua warna untuk setiap siswa",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siapkan sepuluh keadaan berdasarkan buku fiqih yang dipakai.\nBacakan satu keadaan.\nSiswa mengangkat kartu sesuai pendapatnya.\nDua siswa menjelaskan alasannya.\nGuru menyimpulkan sesuai buku, termasuk bila ada perbedaan pendapat."
+  },
+  "sumber": "Bab hal yang membatalkan salat dalam buku atau kitab fiqih yang dipakai di kelas"
+}

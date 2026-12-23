@@ -1,0 +1,31 @@
+{
+  "id": "lompat-garis-bilangan",
+  "judul": "Lompat Garis Bilangan",
+  "rak": "game",
+  "deskripsi": "Penjumlahan dan pengurangan dilakukan dengan melompat di garis bilangan di lantai.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "matematika",
+    "pjok"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kapur atau selotip kertas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Buat garis bilangan 0–20 di lantai.\nSatu siswa berdiri di angka awal, misalnya 7.\nGuru menyebut soal, misalnya tambah 5. Siswa melompat sambil berhitung.\nKelas menyebutkan kalimat matematikanya: 7 + 5 = 12.\nUlangi dengan pengurangan dan arah sebaliknya."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "mengukur-kelas",
+  "judul": "Mengukur Benda di Kelas",
+  "rak": "ide",
+  "deskripsi": "Menaksir dulu, lalu mengukur. Siswa melihat sendiri selisih antara perkiraan dan hasil ukur.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memilih satuan dan alat ukur yang sesuai.",
+    "durasi": "35 menit",
+    "alat": "Penggaris dan meteran",
+    "langkah": "Kelompok memilih lima benda di kelas.\nTaksir panjang setiap benda dan tulis perkiraannya.\nUkur dengan alat yang sesuai.\nHitung selisih perkiraan dan hasil ukur.\nBahas satuan yang tepat untuk benda kecil dan besar."
+  }
+}

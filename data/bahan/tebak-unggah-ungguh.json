@@ -1,0 +1,31 @@
+{
+  "id": "tebak-unggah-ungguh",
+  "judul": "Tebak Unggah-ungguh",
+  "rak": "game",
+  "deskripsi": "Memasangkan kata ngoko, krama, dan krama inggil. Siswa belajar memilih kata sesuai lawan bicaranya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "daerah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Kartu kata Bahasa Jawa",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siapkan kartu, misalnya mangan–nedha–dhahar, turu–tilem–sare, dan lunga–kesah–tindak.\nKelompok menyusun kartu menjadi tiga kolom.\nGuru menyebut lawan bicara, misalnya teman, guru, atau kakek.\nKelompok memilih kata yang tepat dan membuat kalimat pendek.\nPeriksa bersama dengan buku Bahasa Jawa yang dipakai."
+  }
+}

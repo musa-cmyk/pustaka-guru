@@ -1,0 +1,31 @@
+{
+  "id": "robot-manusia",
+  "judul": "Robot Manusia",
+  "rak": "game",
+  "deskripsi": "Seorang siswa menjadi robot yang hanya menuruti perintah persis. Pengenalan algoritma tanpa komputer.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "tik"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "20 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Kartu perintah: maju, belok kanan, belok kiri, ambil",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Buat jalur sederhana dengan kursi atau garis di lantai.\nKelompok menyusun kartu perintah untuk mencapai tujuan.\nRobot menjalankan perintah satu per satu tanpa menebak maksudnya.\nKalau salah jalan, kelompok mencari perintah yang keliru.\nKenalkan istilahnya: urutan langkah disebut algoritma, dan memperbaiki kesalahan disebut debugging."
+  }
+}

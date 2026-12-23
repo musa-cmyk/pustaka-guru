@@ -1,0 +1,28 @@
+{
+  "id": "cs-unplugged",
+  "judul": "CS Unplugged",
+  "rak": "ppt",
+  "deskripsi": "Permainan informatika dengan kartu, tali, dan krayon, tanpa komputer. Berbahasa Inggris.",
+  "link": "https://www.csunplugged.org/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "tik"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Rencana kegiatan di situs web",
+    "edit": "Hanya bisa dilihat"
+  }
+}

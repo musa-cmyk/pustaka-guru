@@ -1,0 +1,29 @@
+{
+  "id": "kata-sandi-kuat",
+  "judul": "Merancang Kata Sandi yang Kuat",
+  "rak": "ide",
+  "deskripsi": "Belajar menjaga akun lewat permainan menilai kata sandi contoh. Siswa tidak menyebutkan sandi aslinya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "tik"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memahami cara menjaga akun dan data pribadi.",
+    "durasi": "30 menit",
+    "alat": "Kartu kata sandi contoh",
+    "langkah": "Tunjukkan contoh sandi yang lemah, misalnya tanggal lahir.\nKelompok mengurutkan kartu sandi dari yang paling lemah.\nRumuskan ciri sandi kuat: panjang, tidak mudah ditebak, dan berbeda untuk setiap akun.\nBuat sandi contoh dari gabungan empat kata acak.\nTegaskan bahwa sandi asli hanya boleh diketahui sendiri dan orang tua."
+  }
+}

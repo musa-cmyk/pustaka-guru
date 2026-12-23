@@ -1,0 +1,30 @@
+{
+  "id": "wawancara-warga-sekolah",
+  "judul": "Wawancara Warga Sekolah",
+  "rak": "ide",
+  "deskripsi": "Siswa mewawancarai penjaga sekolah, pustakawan, atau guru, lalu menulis laporannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "indonesia",
+    "pancasila"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa bertanya dengan santun dan menulis laporan hasil wawancara.",
+    "durasi": "2 pertemuan",
+    "alat": "Buku catatan",
+    "langkah": "Tentukan narasumber dan mintalah izin lebih dulu.\nSiswa menyusun lima pertanyaan terbuka.\nLatihan wawancara dengan teman, termasuk membuka dan menutup dengan sopan.\nLakukan wawancara dan catat jawabannya.\nTulis laporan pendek dan tunjukkan kepada narasumber sebelum dipajang."
+  }
+}

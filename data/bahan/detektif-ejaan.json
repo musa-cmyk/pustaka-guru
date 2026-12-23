@@ -1,0 +1,31 @@
+{
+  "id": "detektif-ejaan",
+  "judul": "Detektif Huruf Besar dan Tanda Baca",
+  "rak": "game",
+  "deskripsi": "Siswa memburu kesalahan ejaan dalam paragraf pendek lalu memperbaikinya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15–20 menit",
+    "pemain": "Berpasangan",
+    "alat": "Paragraf yang sengaja dibuat keliru",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bagikan paragraf berisi sekitar delapan kesalahan ejaan.\nPasangan menandai kesalahan dan menulis perbaikannya.\nSetiap pasangan menjelaskan satu temuan dan alasannya.\nKelas membaca ulang paragraf yang sudah benar.\nSiswa membuat satu kalimat keliru untuk diperbaiki temannya."
+  }
+}

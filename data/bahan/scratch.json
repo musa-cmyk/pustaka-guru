@@ -1,0 +1,27 @@
+{
+  "id": "scratch",
+  "judul": "Scratch",
+  "rak": "ppt",
+  "deskripsi": "Membuat animasi dan permainan dengan menyusun balok perintah. Gratis dari MIT.",
+  "link": "https://scratch.mit.edu/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "tik"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Aplikasi di browser",
+    "edit": "Bisa diedit"
+  }
+}

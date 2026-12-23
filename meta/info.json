@@ -1,7 +1,29 @@
 {
   "schema": 1,
   "announcements": [
-    { "id": "2026-12-23-selamat-datang", "type": "info", "title": "Selamat datang di Pustaka Guru", "body": "Cari bahan menurut rak, kelas, atau mapel. Punya bahan sendiri? Simpan di Google Drive, lalu bagikan lewat tombol Kirim.", "url": "https://musa-cmyk.github.io/pustaka-guru/kirim/", "date": "2026-12-23", "pinned": false }
+    {
+      "id": "2026-12-23-bahan-bertambah",
+      "type": "info",
+      "title": "154 bahan baru",
+      "body": "Ada game tanpa gawai, ide mengajar, jurnal, dan panduan resmi untuk semua mapel. Coba saring menurut kelas atau mapelmu.",
+      "url": "https://musa-cmyk.github.io/pustaka-guru/",
+      "date": "2026-12-23",
+      "pinned": false
+    },
+    {
+      "id": "2026-12-23-selamat-datang",
+      "type": "info",
+      "title": "Selamat datang di Pustaka Guru",
+      "body": "Cari bahan menurut rak, kelas, atau mapel. Punya bahan sendiri? Simpan di Google Drive, lalu bagikan lewat tombol Kirim.",
+      "url": "https://musa-cmyk.github.io/pustaka-guru/kirim/",
+      "date": "2026-12-23",
+      "pinned": false
+    }
   ],
-  "donation": { "saweria": "https://saweria.co/pixeldev", "trakteer": "", "github": "", "message": "Pustaka ini gratis, tanpa iklan, dan open source. Kalau terbantu, traktir kopi pengembangnya 🙏" }
+  "donation": {
+    "saweria": "https://saweria.co/pixeldev",
+    "trakteer": "",
+    "github": "",
+    "message": "Pustaka ini gratis, tanpa iklan, dan open source. Kalau terbantu, traktir kopi pengembangnya 🙏"
+  }
 }

@@ -1,0 +1,34 @@
+{
+  "id": "educandy",
+  "judul": "Educandy",
+  "rak": "game",
+  "deskripsi": "Mengubah daftar kata atau soal menjadi permainan mencocokkan, memori, dan teka-teki silang.",
+  "link": "https://www.educandy.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "inggris",
+    "arab",
+    "indonesia",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu internet",
+    "langkah": "Masukkan daftar kata atau pasangan soal dan jawaban.\nPilih jenis permainan.\nTampilkan di proyektor.\nSiswa maju bergantian."
+  }
+}

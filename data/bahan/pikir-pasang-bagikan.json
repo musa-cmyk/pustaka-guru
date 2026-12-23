@@ -1,0 +1,24 @@
+{
+  "id": "pikir-pasang-bagikan",
+  "judul": "Pikir, Pasang, Bagikan",
+  "rak": "ide",
+  "deskripsi": "Semua siswa berpikir dulu sebelum menjawab. Membantu siswa pendiam ikut berbicara.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Semua siswa terlibat menjawab pertanyaan.",
+    "durasi": "10 menit",
+    "langkah": "Ajukan satu pertanyaan terbuka.\nBeri satu menit untuk berpikir sendiri tanpa bersuara.\nSiswa berbagi jawaban dengan teman sebangku.\nTunjuk beberapa pasangan untuk menyampaikan jawaban temannya.\nSimpulkan bersama."
+  }
+}

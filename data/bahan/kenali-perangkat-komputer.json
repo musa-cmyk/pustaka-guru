@@ -1,0 +1,30 @@
+{
+  "id": "kenali-perangkat-komputer",
+  "judul": "Siapa Aku di Dalam Komputer?",
+  "rak": "game",
+  "deskripsi": "Menebak perangkat komputer dari petunjuk fungsinya, lalu mengelompokkan masukan dan keluaran.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "tik"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Kartu gambar perangkat dan kartu petunjuk",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Bacakan petunjuk, misalnya: aku dipakai untuk mengetik.\nKelompok mengangkat kartu gambar yang cocok.\nSetelah semua terjawab, kelompokkan menjadi perangkat masukan dan keluaran.\nBahas perangkat yang bisa menjadi keduanya, misalnya layar sentuh."
+  }
+}

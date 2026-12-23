@@ -1,0 +1,29 @@
+{
+  "id": "membaca-nyaring",
+  "judul": "Membaca Nyaring Interaktif",
+  "rak": "ide",
+  "deskripsi": "Guru membacakan buku sambil berhenti untuk bertanya dan menebak kelanjutannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Menumbuhkan minat baca dan pemahaman cerita.",
+    "durasi": "15–20 menit",
+    "alat": "Satu buku cerita bergambar",
+    "langkah": "Pilih buku dan baca lebih dulu untuk menandai tempat berhenti.\nTunjukkan sampul dan minta siswa menebak isinya.\nBaca dengan suara dan ekspresi yang jelas.\nBerhenti dua atau tiga kali untuk bertanya: mengapa tokohnya begitu?\nTutup dengan menggambar bagian yang paling diingat."
+  }
+}

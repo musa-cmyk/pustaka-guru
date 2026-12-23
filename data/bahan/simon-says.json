@@ -1,0 +1,30 @@
+{
+  "id": "simon-says",
+  "judul": "Simon Says",
+  "rak": "game",
+  "deskripsi": "Siswa hanya mengikuti perintah yang diawali kata Simon says. Cocok untuk mengenalkan kata kerja dan anggota tubuh.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "inggris"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "5–10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Kenalkan perintahnya dulu dengan peragaan, misalnya touch your nose dan clap your hands.\nGuru memberi perintah. Siswa bergerak hanya kalau ada kata Simon says.\nYang keliru tetap ikut bermain dan mendapat satu tanda.\nSetelah lancar, siswa bergantian memimpin.\nTutup dengan menuliskan lima kata yang dipakai."
+  }
+}

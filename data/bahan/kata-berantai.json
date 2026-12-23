@@ -1,0 +1,30 @@
+{
+  "id": "kata-berantai",
+  "judul": "Kata Berantai",
+  "rak": "game",
+  "deskripsi": "Kata baru harus diawali suku kata terakhir dari kata sebelumnya. Ringan dan memperkaya kosakata.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "5–10 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Guru menyebut satu kata, misalnya buku.\nSiswa berikutnya menyebut kata yang diawali suku kata terakhirnya, misalnya kursi.\nLanjutkan bergiliran tanpa mengulang kata.\nKata yang jarang dikenal dijelaskan artinya.\nKelas atas dapat diberi batas tema, misalnya hanya kata benda."
+  }
+}

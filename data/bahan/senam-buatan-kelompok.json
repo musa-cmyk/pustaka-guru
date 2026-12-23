@@ -1,0 +1,30 @@
+{
+  "id": "senam-buatan-kelompok",
+  "judul": "Senam Buatan Kelompok",
+  "rak": "ide",
+  "deskripsi": "Kelompok menyusun gerakan pemanasan sendiri lalu memimpin kelas.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "pjok"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menyusun rangkaian gerak dan berani memimpin.",
+    "durasi": "2 × 35 menit",
+    "alat": "Ruang terbuka",
+    "langkah": "Ingatkan urutannya: pemanasan, gerak inti, dan pendinginan.\nSetiap kelompok menyusun delapan gerakan yang aman.\nLatihan dengan hitungan dua kali delapan.\nKelompok bergantian memimpin.\nBeri masukan tentang keamanan dan kekompakan gerakan."
+  }
+}

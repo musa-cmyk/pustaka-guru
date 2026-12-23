@@ -1,0 +1,31 @@
+{
+  "id": "tutor-sebaya-lima-belas-menit",
+  "judul": "Tutor Sebaya Lima Belas Menit",
+  "rak": "ide",
+  "deskripsi": "Siswa yang sudah paham membantu temannya dengan panduan singkat dari guru.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "matematika",
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Memberi bantuan lebih dekat kepada siswa yang belum paham.",
+    "durasi": "15 menit",
+    "alat": "Lembar latihan bertingkat",
+    "langkah": "Kelompokkan siswa berdasarkan hasil tiket keluar atau latihan.\nJelaskan aturan tutor: bertanya dan memberi petunjuk, bukan memberi jawaban.\nPasangkan siswa dan mulai dari satu contoh.\nGuru berkeliling mendampingi yang paling membutuhkan.\nTukar peran pada materi lain supaya semua pernah menjadi tutor."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lompat-angka-arab",
+  "judul": "Lompat Angka Arab",
+  "rak": "game",
+  "deskripsi": "Melompat ke angka yang disebutkan dalam bahasa Arab. Belajar bilangan 1–5 sambil bergerak.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 5 siswa",
+    "alat": "Kapur atau kertas bernomor",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Buat lima petak bertuliskan angka.\nKenalkan bilangannya: وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ.\nGuru menyebut satu bilangan, siswa melompat ke petaknya sambil mengucapkan.\nNaikkan menjadi dua bilangan berurutan.\nSiswa bergantian menjadi pemberi aba-aba."
+  }
+}

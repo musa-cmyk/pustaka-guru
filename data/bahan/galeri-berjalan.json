@@ -1,0 +1,30 @@
+{
+  "id": "galeri-berjalan",
+  "judul": "Galeri Berjalan",
+  "rak": "ide",
+  "deskripsi": "Hasil kerja kelompok dipajang, lalu siswa berkeliling memberi komentar yang membangun.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa belajar dari karya kelompok lain dan memberi masukan dengan santun.",
+    "durasi": "30 menit",
+    "alat": "Kertas besar, selotip, kertas tempel",
+    "langkah": "Pajang hasil kerja setiap kelompok di dinding.\nSatu siswa tinggal sebagai penjelas, yang lain berkeliling.\nSetiap pengunjung menempel satu pujian dan satu pertanyaan.\nKelompok kembali dan membaca masukan.\nPerbaiki satu hal dari karyanya."
+  }
+}

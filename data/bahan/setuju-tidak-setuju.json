@@ -1,0 +1,31 @@
+{
+  "id": "setuju-tidak-setuju",
+  "judul": "Pindah Tempat: Setuju atau Tidak?",
+  "rak": "game",
+  "deskripsi": "Siswa memilih sisi kelas sesuai pendapatnya, lalu memberi alasan. Melatih menghargai perbedaan.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "pancasila",
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15–20 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Dua kertas bertulisan setuju dan tidak setuju",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tempel kedua kertas di sisi kelas yang berbeda.\nBacakan pernyataan, misalnya: PR sebaiknya dikerjakan bersama teman.\nSiswa berpindah ke sisi yang sesuai pendapatnya.\nBeberapa siswa dari tiap sisi menyampaikan alasan tanpa menyela.\nSiswa boleh berpindah kalau berubah pikiran, lalu menjelaskan sebabnya."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gobak-sodor",
+  "judul": "Gobak Sodor",
+  "rak": "game",
+  "deskripsi": "Permainan tradisional untuk kelincahan, strategi, dan kerja sama.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "pjok",
+    "daerah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "30 menit",
+    "pemain": "Dua regu berisi 4–6 siswa",
+    "alat": "Lapangan bergaris",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Buat lapangan berpetak dan pastikan permukaannya tidak licin.\nRegu penjaga berdiri di setiap garis dan hanya boleh bergerak di garisnya.\nRegu penyerang berusaha melewati semua garis lalu kembali tanpa tersentuh.\nKalau ada yang tersentuh, regu bertukar peran.\nTutup dengan membahas kerja sama yang berhasil."
+  }
+}

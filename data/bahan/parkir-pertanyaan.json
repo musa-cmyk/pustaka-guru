@@ -1,0 +1,25 @@
+{
+  "id": "parkir-pertanyaan",
+  "judul": "Papan Parkir Pertanyaan",
+  "rak": "ide",
+  "deskripsi": "Tempat menempel pertanyaan yang belum sempat dibahas supaya pelajaran tetap berjalan dan rasa ingin tahu tidak hilang.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Menampung pertanyaan siswa tanpa memotong pelajaran.",
+    "durasi": "5 menit setiap hari",
+    "alat": "Kertas tempel dan sudut papan",
+    "langkah": "Sediakan satu sudut papan bertuliskan Parkir Pertanyaan.\nSiswa menempel pertanyaannya kapan saja.\nAmbil dua pertanyaan di akhir pelajaran.\nJawab bersama, atau jadikan tugas mencari tahu.\nPindahkan yang sudah terjawab ke kolom selesai."
+  }
+}

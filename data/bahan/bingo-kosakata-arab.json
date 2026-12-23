@@ -1,0 +1,30 @@
+{
+  "id": "bingo-kosakata-arab",
+  "judul": "Bingo Kosakata Arab",
+  "rak": "game",
+  "deskripsi": "Bingo dengan gambar atau tulisan Arab. Siswa mendengar kata dan menandai artinya.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15–20 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kertas berkotak 3 × 3",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tulis 12 kata yang sudah dipelajari di papan tulis.\nSiswa memilih sembilan kata dan mengisi kotaknya sendiri.\nGuru menyebut kata dalam bahasa Arab. Siswa menandai kotaknya.\nYang mendapat satu garis lurus menyebut bingo dan membaca ketiga katanya beserta artinya.\nLanjutkan sampai semua kata terpakai."
+  }
+}

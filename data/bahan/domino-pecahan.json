@@ -1,0 +1,29 @@
+{
+  "id": "domino-pecahan",
+  "judul": "Domino Pecahan Senilai",
+  "rak": "game",
+  "deskripsi": "Menyambung kartu gambar dan lambang pecahan yang nilainya sama.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "20 menit",
+    "pemain": "Kelompok 3–4 siswa",
+    "alat": "Kartu domino buatan sendiri",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siapkan kartu dengan dua sisi: gambar pecahan dan lambang pecahan lain.\nBagikan kartu sampai habis, sisakan satu di tengah.\nSiswa menyambung kartu yang nilainya sama, misalnya 1/2 dengan gambar 2/4.\nTeman boleh meminta penjelasan sebelum kartu diterima.\nKelompok selesai setelah kartunya habis atau tidak bisa disambung lagi."
+  }
+}

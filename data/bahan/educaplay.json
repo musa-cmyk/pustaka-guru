@@ -1,0 +1,30 @@
+{
+  "id": "educaplay",
+  "judul": "Educaplay",
+  "rak": "game",
+  "deskripsi": "Pembuat permainan kuis cepat, teka-teki, dan mencocokkan dengan gambar.",
+  "link": "https://www.educaplay.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–15 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu internet",
+    "langkah": "Pilih jenis aktivitas.\nIsi soal dan jawabannya.\nCoba sendiri lebih dulu.\nMainkan bersama di proyektor atau bagikan link."
+  }
+}

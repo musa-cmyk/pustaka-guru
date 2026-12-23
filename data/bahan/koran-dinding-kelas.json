@@ -1,0 +1,30 @@
+{
+  "id": "koran-dinding-kelas",
+  "judul": "Koran Dinding Kelas",
+  "rak": "ide",
+  "deskripsi": "Siswa menjadi redaksi yang menulis berita, pantun, dan gambar tentang kegiatan sekolah.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "indonesia",
+    "seni"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menulis untuk pembaca yang nyata.",
+    "durasi": "2–3 pertemuan",
+    "alat": "Kertas besar, gunting, lem, alat tulis",
+    "langkah": "Bagi tugas: penulis berita, penulis pantun, ilustrator, dan penyunting.\nKumpulkan bahan dari kegiatan pekan itu.\nTulis draf dan saling memeriksa ejaan.\nSusun tata letak, lalu tempel.\nPajang di tempat yang dilewati kelas lain dan ganti setiap bulan."
+  }
+}

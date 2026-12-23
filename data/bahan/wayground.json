@@ -1,0 +1,30 @@
+{
+  "id": "wayground",
+  "judul": "Wayground (dulu Quizizz)",
+  "rak": "game",
+  "deskripsi": "Kuis yang bisa dikerjakan dengan kecepatan masing-masing, jadi siswa tidak terburu-buru.",
+  "link": "https://wayground.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15–20 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu gawai siswa",
+    "langkah": "Pilih kuis yang ada atau buat sendiri.\nMulai secara langsung atau jadikan tugas rumah.\nSiswa mengerjakan sesuai kecepatannya.\nLihat laporan untuk menentukan materi yang perlu diulang."
+  }
+}

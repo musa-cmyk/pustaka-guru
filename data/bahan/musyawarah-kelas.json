@@ -1,0 +1,30 @@
+{
+  "id": "musyawarah-kelas",
+  "judul": "Musyawarah Memilih Kegiatan Kelas",
+  "rak": "ide",
+  "deskripsi": "Siswa berlatih mengambil keputusan bersama tentang hal yang benar-benar akan dijalankan.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "pancasila"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menyampaikan pendapat dan menerima keputusan bersama.",
+    "durasi": "35 menit",
+    "alat": "Kertas usulan",
+    "langkah": "Sampaikan satu hal yang boleh diputuskan siswa, misalnya kegiatan Jumat bersih.\nSetiap kelompok mengajukan satu usulan dan alasannya.\nBahas kelebihan dan kesulitan setiap usulan.\nCari mufakat. Pemungutan suara dipakai kalau mufakat tidak tercapai.\nLaksanakan keputusannya dan tinjau hasilnya."
+  }
+}

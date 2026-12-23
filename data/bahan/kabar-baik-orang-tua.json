@@ -1,0 +1,25 @@
+{
+  "id": "kabar-baik-orang-tua",
+  "judul": "Kabar Baik untuk Orang Tua",
+  "rak": "ide",
+  "deskripsi": "Mengirim pesan singkat tentang kemajuan siswa, tidak hanya saat ada masalah.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Membangun kerja sama dengan orang tua.",
+    "durasi": "5 menit setiap hari",
+    "alat": "Daftar siswa dan aplikasi pesan",
+    "langkah": "Buat daftar siswa dan jadwalkan dua atau tiga nama setiap hari.\nCatat satu kemajuan yang nyata dan khusus.\nKirim pesan pribadi, misalnya: hari ini Ananda berani membaca di depan kelas.\nJangan membandingkan dengan siswa lain.\nPastikan setiap siswa mendapat giliran dalam sebulan."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "estafet-siklus-air",
+  "judul": "Estafet Siklus Air",
+  "rak": "game",
+  "deskripsi": "Menyusun tahap siklus air secara berantai sambil menjelaskan yang terjadi di setiap tahap.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 5 siswa",
+    "alat": "Kartu penguapan, pengembunan, hujan, dan aliran air",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Setiap kelompok mendapat kartu yang sudah diacak.\nSiswa maju bergantian memasang satu kartu dengan urutan yang benar.\nPemasang kartu menjelaskan yang terjadi pada tahap itu.\nKelompok lain boleh membetulkan.\nHubungkan dengan kejadian sehari-hari, misalnya jemuran yang kering."
+  }
+}

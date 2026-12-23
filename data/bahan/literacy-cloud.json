@@ -1,0 +1,28 @@
+{
+  "id": "literacy-cloud",
+  "judul": "Literacy Cloud",
+  "rak": "ppt",
+  "deskripsi": "Buku cerita anak dari Room to Read yang bisa dibaca gratis di ponsel, tablet, atau komputer.",
+  "link": "https://literacycloud.org/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "format": "Buku digital di situs web",
+    "edit": "Hanya bisa dilihat"
+  }
+}

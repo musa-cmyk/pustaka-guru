@@ -1,0 +1,28 @@
+{
+  "id": "perkenalan-bahasa-arab",
+  "judul": "Perkenalan dalam Bahasa Arab",
+  "rak": "ide",
+  "deskripsi": "Berlatih menyapa dan menyebutkan nama lewat percakapan pendek dengan banyak teman.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memperkenalkan diri dalam bahasa Arab.",
+    "durasi": "25 menit",
+    "alat": "Kartu percakapan",
+    "langkah": "Contohkan percakapan: مَا اسْمُكَ؟ untuk laki-laki dan مَا اسْمُكِ؟ untuk perempuan, dijawab اِسْمِي lalu nama.\nUcapkan bersama beberapa kali.\nSiswa berkeliling dan berkenalan dengan lima teman.\nCatat nama teman yang sudah ditanya.\nDua pasangan memperagakannya di depan kelas."
+  }
+}

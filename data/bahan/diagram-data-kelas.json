@@ -1,0 +1,29 @@
+{
+  "id": "diagram-data-kelas",
+  "judul": "Diagram dari Data Kelas",
+  "rak": "ide",
+  "deskripsi": "Mengumpulkan data ringan dari teman sekelas lalu menyajikannya dalam diagram batang.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa mengumpulkan, menyajikan, dan membaca data.",
+    "durasi": "2 × 35 menit",
+    "alat": "Kertas berpetak dan pensil warna",
+    "langkah": "Pilih pertanyaan ringan, misalnya buah kesukaan atau cara berangkat sekolah.\nSiswa mengumpulkan jawaban dengan turus.\nPindahkan ke tabel, lalu ke diagram batang.\nSetiap kelompok membuat tiga pertanyaan dari diagramnya.\nTukar diagram dan jawab pertanyaan kelompok lain."
+  }
+}

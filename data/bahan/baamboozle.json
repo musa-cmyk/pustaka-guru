@@ -1,0 +1,25 @@
+{
+  "id": "baamboozle",
+  "judul": "Baamboozle",
+  "rak": "game",
+  "deskripsi": "Permainan beregu di satu layar. Siswa tidak perlu memegang gawai.",
+  "link": "https://www.baamboozle.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–20 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Cukup satu proyektor",
+    "langkah": "Cari permainan sesuai materi atau buat sendiri.\nBagi kelas menjadi beberapa regu.\nRegu memilih nomor dan menjawab soal di baliknya.\nSkor dihitung otomatis sampai kotak habis."
+  }
+}

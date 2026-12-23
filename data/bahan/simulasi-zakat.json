@@ -1,0 +1,28 @@
+{
+  "id": "simulasi-zakat",
+  "judul": "Simulasi Pembagian Zakat",
+  "rak": "ide",
+  "deskripsi": "Siswa berperan sebagai panitia yang menentukan siapa yang berhak menerima zakat.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "fiqih"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa mengenal golongan penerima zakat dan tugas amil.",
+    "durasi": "2 × 35 menit",
+    "alat": "Kartu tokoh dan kartu harta contoh",
+    "langkah": "Kenalkan delapan golongan penerima zakat.\nBagikan kartu tokoh dengan keadaan yang berbeda.\nKelompok panitia memutuskan siapa yang berhak dan menulis alasannya.\nBandingkan keputusan antarkelompok dan periksa dengan buku.\nBahas pentingnya menjaga kehormatan penerima zakat."
+  },
+  "sumber": "QS. At-Taubah ayat 60"
+}

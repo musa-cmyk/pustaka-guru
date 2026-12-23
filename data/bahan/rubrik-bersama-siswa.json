@@ -1,0 +1,29 @@
+{
+  "id": "rubrik-bersama-siswa",
+  "judul": "Menyusun Rubrik Bersama Siswa",
+  "rak": "ide",
+  "deskripsi": "Siswa ikut menentukan ciri karya yang baik sebelum mulai mengerjakannya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa memahami tujuan dan ukuran keberhasilan tugas.",
+    "durasi": "20 menit",
+    "alat": "Dua contoh karya tanpa nama",
+    "langkah": "Tunjukkan dua contoh karya yang mutunya berbeda.\nTanyakan apa yang membuat salah satunya lebih baik.\nRangkum menjadi tiga sampai empat kriteria.\nJelaskan arti baik, cukup, dan perlu dibantu untuk setiap kriteria.\nSiswa menilai karyanya sendiri sebelum dikumpulkan."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "kahoot",
+  "judul": "Kahoot!",
+  "rak": "game",
+  "deskripsi": "Kuis cepat yang dimainkan bersama di kelas. Paket gratis untuk guru dibatasi jumlah pemainnya.",
+  "link": "https://kahoot.com/",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10–20 menit",
+    "pemain": "Seluruh kelas",
+    "kebutuhan": "Perlu gawai siswa",
+    "langkah": "Buat kuis atau cari yang sudah tersedia.\nTampilkan kode permainan di proyektor.\nSiswa bergabung dari gawai, sendiri atau berkelompok.\nBahas soal yang paling banyak keliru."
+  }
+}

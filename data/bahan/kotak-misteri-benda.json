@@ -1,0 +1,30 @@
+{
+  "id": "kotak-misteri-benda",
+  "judul": "Kotak Misteri Benda",
+  "rak": "game",
+  "deskripsi": "Menebak benda di dalam kotak hanya dengan meraba, lalu menyebutkan sifatnya.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kardus berlubang dan benda yang aman",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Masukkan satu benda yang aman, misalnya spons, kunci, atau batu halus.\nSiswa meraba tanpa melihat dan menyebut sifatnya: keras, lunak, kasar, halus.\nKelas menebak dari petunjuk itu.\nTunjukkan bendanya dan periksa kecocokan sifatnya.\nKelompokkan semua benda berdasarkan sifat di papan tulis."
+  }
+}

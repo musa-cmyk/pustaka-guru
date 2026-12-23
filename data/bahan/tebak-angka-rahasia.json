@@ -1,0 +1,30 @@
+{
+  "id": "tebak-angka-rahasia",
+  "judul": "Tebak Angka Rahasia",
+  "rak": "game",
+  "deskripsi": "Menebak angka dari petunjuk lebih besar atau lebih kecil. Melatih urutan bilangan dan cara menebak yang cerdik.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "5–10 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Papan tulis",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Satu siswa menulis angka rahasia di kertas, misalnya antara 1 dan 100.\nKelas menebak satu angka.\nSiswa pemegang rahasia menjawab lebih besar atau lebih kecil.\nTandai batasnya di garis bilangan pada papan tulis.\nBahas cara menebak yang paling sedikit langkahnya."
+  }
+}

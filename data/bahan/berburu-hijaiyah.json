@@ -1,0 +1,29 @@
+{
+  "id": "berburu-hijaiyah",
+  "judul": "Berburu Huruf Hijaiyah",
+  "rak": "game",
+  "deskripsi": "Mencari huruf hijaiyah yang disembunyikan di kelas, lalu mengucapkan bunyinya.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2"
+  ],
+  "mapel": [
+    "quran"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kartu huruf hijaiyah",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Sembunyikan kartu di tempat yang aman dan mudah dijangkau.\nSetiap siswa mencari satu kartu.\nSiswa menunjukkan kartunya dan mengucapkan bunyinya.\nGuru membetulkan makhrajnya dengan contoh.\nSusun kartu sesuai urutan hijaiyah bersama-sama."
+  },
+  "sumber": "Buku tahsin atau Iqra yang dipakai di kelas"
+}

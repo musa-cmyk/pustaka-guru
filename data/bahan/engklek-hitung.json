@@ -1,0 +1,32 @@
+{
+  "id": "engklek-hitung",
+  "judul": "Engklek Hitung",
+  "rak": "game",
+  "deskripsi": "Engklek dengan angka atau soal di setiap petaknya. Bergerak sambil berlatih berhitung.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "pjok",
+    "matematika",
+    "daerah"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "20 menit",
+    "pemain": "Kelompok 4–5 siswa",
+    "alat": "Kapur dan pecahan genting yang tumpul",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Gambar petak engklek dan tulis angka di dalamnya.\nSiswa melempar gacuk ke satu petak.\nIa melompati petak itu dan menjumlahkan angka yang diinjak.\nTeman memeriksa hitungannya.\nUntuk kelas 3, ganti angka dengan soal perkalian."
+  }
+}

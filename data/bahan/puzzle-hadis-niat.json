@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-hadis-niat",
+  "judul": "Puzzle Hadis tentang Niat",
+  "rak": "game",
+  "deskripsi": "Menyusun potongan hadis dan artinya sampai urut, lalu menghafalkannya bersama.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "hadis"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "20 menit",
+    "pemain": "Kelompok 4–5 siswa",
+    "alat": "Potongan kertas berisi penggalan hadis dan artinya",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Salin teks hadis dari buku yang dipakai, lalu potong per penggalan.\nKelompok menyusun penggalan Arabnya.\nPasangkan setiap penggalan dengan artinya.\nBaca bersama tiga kali, lalu tutup satu penggalan dan ulangi.\nSiswa memberi contoh perbuatan yang niatnya perlu dijaga."
+  },
+  "sumber": "HR. Bukhari no. 1 dan Muslim no. 1907"
+}

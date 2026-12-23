@@ -1,0 +1,30 @@
+{
+  "id": "sudut-tenang",
+  "judul": "Sudut Tenang di Kelas",
+  "rak": "ide",
+  "deskripsi": "Tempat singkat bagi siswa untuk menenangkan diri sebelum kembali belajar, bukan tempat hukuman.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa belajar mengenali dan mengelola perasaannya.",
+    "durasi": "3–5 menit saat dibutuhkan",
+    "alat": "Alas duduk, kartu perasaan, jam pasir",
+    "langkah": "Siapkan sudut kecil yang tetap terlihat oleh guru.\nKenalkan fungsinya kepada seluruh kelas.\nLatih cara memakainya: duduk, tarik napas pelan, pilih kartu perasaan.\nSiswa kembali setelah waktunya selesai.\nAjak berbicara berdua kalau sering dipakai oleh siswa yang sama."
+  }
+}

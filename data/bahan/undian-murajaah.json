@@ -1,0 +1,26 @@
+{
+  "id": "undian-murajaah",
+  "judul": "Undian Murajaah",
+  "rak": "game",
+  "deskripsi": "Mengundi nama surat untuk diulang bersama. Unsur kejutan membuat murajaah lebih ditunggu.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "tahfiz"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "10 menit",
+    "pemain": "Seluruh kelas",
+    "alat": "Kotak dan kertas bernama surat",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Tulis nama surat yang sudah dihafal di kertas kecil.\nSatu siswa mengambil satu kertas.\nKelas membaca surat itu bersama dengan tartil.\nDua siswa membaca bergiliran untuk diperiksa bacaannya.\nPisahkan surat yang belum lancar untuk diulang besok."
+  },
+  "sumber": "Surat yang sudah dihafal di kelas, diperiksa dengan mushaf"
+}

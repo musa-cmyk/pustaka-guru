@@ -1,0 +1,30 @@
+{
+  "id": "reporter-sejarah-islam",
+  "judul": "Reporter Sejarah Islam",
+  "rak": "ide",
+  "deskripsi": "Siswa melaporkan peristiwa sejarah seperti pembawa berita, tanpa memerankan Nabi dan para sahabat.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ski",
+    "indonesia"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menceritakan peristiwa sejarah dengan runtut dan mengambil teladannya.",
+    "durasi": "2 × 35 menit",
+    "alat": "Buku SKI dan naskah pendek",
+    "langkah": "Setiap kelompok memilih satu peristiwa dari buku SKI.\nCatat apa yang terjadi, di mana, kapan, dan pelajarannya.\nTulis naskah berita satu halaman.\nSampaikan sebagai pembawa berita dan reporter.\nKelas memeriksa kecocokannya dengan buku."
+  },
+  "sumber": "Buku SKI yang dipakai di kelas"
+}

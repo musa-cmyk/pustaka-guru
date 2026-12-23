@@ -1,0 +1,29 @@
+{
+  "id": "tokoh-khulafaur-rasyidin",
+  "judul": "Siapa Khalifah Ini?",
+  "rak": "game",
+  "deskripsi": "Menebak salah satu Khulafaur Rasyidin dari petunjuk yang makin jelas.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ski"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "durasi": "15 menit",
+    "pemain": "Kelompok 4 siswa",
+    "alat": "Kartu petunjuk",
+    "kebutuhan": "Tanpa gawai",
+    "langkah": "Siapkan empat petunjuk untuk setiap khalifah dari buku SKI, dari yang sulit ke yang mudah.\nBacakan petunjuk pertama. Kelompok boleh menjawab satu kali.\nKalau belum terjawab, bacakan petunjuk berikutnya.\nSetelah terjawab, bahas satu keteladanannya.\nUrutkan keempat khalifah pada garis waktu."
+  },
+  "sumber": "Buku SKI yang dipakai di kelas"
+}

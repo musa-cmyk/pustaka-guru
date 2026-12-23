@@ -1,0 +1,30 @@
+{
+  "id": "tahsin-berpasangan",
+  "judul": "Tahsin Berpasangan",
+  "rak": "ide",
+  "deskripsi": "Siswa saling menyimak dengan panduan sederhana sebelum setoran kepada guru.",
+  "link": "",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "quran"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa lebih siap saat setoran dan terbiasa menyimak bacaan.",
+    "durasi": "15 menit",
+    "alat": "Mushaf dan lembar simak",
+    "langkah": "Guru mencontohkan bacaan dan menjelaskan satu hal yang disimak, misalnya panjang pendek.\nSiswa A membaca, siswa B menyimak dan memberi tanda pada lembar simak.\nBertukar peran.\nSiswa memperbaiki bagian yang ditandai.\nGuru menyimak langsung dan memastikan koreksinya benar."
+  },
+  "sumber": "Buku tahsin yang dipakai di kelas dan mushaf"
+}

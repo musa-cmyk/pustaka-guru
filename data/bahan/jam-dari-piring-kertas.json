@@ -1,0 +1,29 @@
+{
+  "id": "jam-dari-piring-kertas",
+  "judul": "Jam dari Piring Kertas",
+  "rak": "ide",
+  "deskripsi": "Setiap siswa membuat jam sendiri untuk berlatih membaca waktu.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "1",
+    "2",
+    "3"
+  ],
+  "mapel": [
+    "matematika"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa membaca jam dan menghubungkannya dengan kegiatan harian.",
+    "durasi": "35 menit",
+    "alat": "Piring kertas, karton, paku payung tumpul atau kancing",
+    "langkah": "Siswa menulis angka 1–12 di tepi piring.\nPasang jarum pendek dan jarum panjang dari karton. Guru membantu bagian yang tajam.\nGuru menyebut waktu, siswa memutar jarumnya.\nSiswa menunjukkan jam bangun, sekolah, dan tidur.\nBerpasangan saling memberi soal."
+  }
+}

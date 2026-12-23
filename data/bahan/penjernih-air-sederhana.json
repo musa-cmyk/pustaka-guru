@@ -1,0 +1,28 @@
+{
+  "id": "penjernih-air-sederhana",
+  "judul": "Penjernih Air Sederhana",
+  "rak": "ide",
+  "deskripsi": "Menyaring air keruh dengan bahan alam dan membandingkan hasilnya. Air hasil percobaan tidak untuk diminum.",
+  "link": "",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [
+    "5",
+    "6"
+  ],
+  "mapel": [
+    "ipas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "rinci": {
+    "tujuan": "Siswa menjelaskan cara kerja penyaringan lewat percobaan.",
+    "durasi": "2 × 35 menit",
+    "alat": "Botol bekas, kerikil, pasir, ijuk atau kapas, air keruh",
+    "langkah": "Guru memotong botol dan merapikan tepinya.\nSusun bahan berlapis dari yang halus di dekat mulut botol sampai yang kasar di atas.\nTuang air keruh perlahan dan amati.\nBandingkan warna air sebelum dan sesudah.\nIngatkan bahwa air yang jernih belum tentu bebas kuman, jadi tidak boleh diminum."
+  }
+}
