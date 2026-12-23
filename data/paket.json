@@ -1,0 +1,257 @@
+[
+  {
+    "id": "minggu-pertama",
+    "judul": "Minggu pertama sekolah",
+    "ikon": "handshake",
+    "deskripsi": "Saling mengenal, membuat kesepakatan, dan menata kebiasaan sebelum masuk materi.",
+    "isi": [
+      {
+        "id": "siapa-aku"
+      },
+      {
+        "id": "lingkaran-berpasangan",
+        "catatan": "Hari pertama, supaya semua berbicara"
+      },
+      {
+        "id": "dua-benar-satu-salah",
+        "catatan": "Untuk kelas 3 ke atas"
+      },
+      {
+        "id": "kesepakatan-kelas",
+        "catatan": "Hari kedua atau ketiga"
+      },
+      {
+        "id": "disiplin-bukan-hukuman",
+        "catatan": "Bacaan sebelum menyusun kesepakatan"
+      },
+      {
+        "id": "kabar-baik-orang-tua",
+        "catatan": "Mulai dari pekan pertama"
+      },
+      {
+        "id": "templat-absensi"
+      }
+    ]
+  },
+  {
+    "id": "administrasi-awal-tahun",
+    "judul": "Administrasi awal tahun",
+    "ikon": "folder-check",
+    "deskripsi": "Berkas dan panduan yang biasanya ditagih di awal tahun ajaran.",
+    "isi": [
+      {
+        "id": "templat-modul-ajar"
+      },
+      {
+        "id": "templat-modul-ajar-diniyah",
+        "catatan": "Untuk guru diniyah"
+      },
+      {
+        "id": "templat-jurnal-mengajar"
+      },
+      {
+        "id": "templat-daftar-nilai"
+      },
+      {
+        "id": "templat-absensi"
+      },
+      {
+        "id": "cp-agama-2026",
+        "catatan": "Cek capaian yang berubah"
+      },
+      {
+        "id": "panduan-pembelajaran-asesmen-2025"
+      }
+    ]
+  },
+  {
+    "id": "kelas-mulai-ribut",
+    "judul": "Kelas mulai ribut",
+    "ikon": "volume-2",
+    "deskripsi": "Cara singkat mengembalikan perhatian, lalu langkah supaya tidak terulang.",
+    "isi": [
+      {
+        "id": "tiru-pola-irama",
+        "catatan": "Paling cepat, tanpa persiapan"
+      },
+      {
+        "id": "tepuk-kelipatan"
+      },
+      {
+        "id": "estafet-bola-kertas",
+        "catatan": "Kalau siswa perlu bergerak"
+      },
+      {
+        "id": "sudut-tenang",
+        "catatan": "Untuk siswa yang perlu menenangkan diri"
+      },
+      {
+        "id": "kesepakatan-kelas",
+        "catatan": "Tinjau lagi bersama siswa"
+      },
+      {
+        "id": "kelola-kelas-disiplin-motivasi"
+      }
+    ]
+  },
+  {
+    "id": "persiapan-asts",
+    "judul": "Persiapan ASTS dan ASAS",
+    "ikon": "clipboard-check",
+    "deskripsi": "Mengulang materi tanpa ceramah panjang, sambil mencari siswa yang masih butuh bantuan.",
+    "isi": [
+      {
+        "id": "refleksi-lampu-lalu-lintas",
+        "catatan": "Cari materi yang belum dipahami"
+      },
+      {
+        "id": "tutor-sebaya-lima-belas-menit"
+      },
+      {
+        "id": "belajar-jigsaw",
+        "catatan": "Untuk materi yang banyak"
+      },
+      {
+        "id": "baamboozle",
+        "catatan": "Satu proyektor, siswa tanpa gawai"
+      },
+      {
+        "id": "lempar-tanya",
+        "catatan": "Tanpa gawai"
+      },
+      {
+        "id": "tiket-keluar",
+        "catatan": "Di akhir setiap sesi"
+      },
+      {
+        "id": "templat-daftar-nilai"
+      }
+    ]
+  },
+  {
+    "id": "ramadan",
+    "judul": "Ramadan di kelas",
+    "ikon": "moon-star",
+    "deskripsi": "Kegiatan ringan yang tetap bermakna saat siswa berpuasa.",
+    "isi": [
+      {
+        "id": "undian-murajaah"
+      },
+      {
+        "id": "target-hafalan-mandiri"
+      },
+      {
+        "id": "jurnal-syukur"
+      },
+      {
+        "id": "satu-hadis-satu-pekan"
+      },
+      {
+        "id": "kotak-kebaikan"
+      },
+      {
+        "id": "simulasi-zakat",
+        "catatan": "Menjelang Idulfitri, kelas 5–6"
+      },
+      {
+        "id": "quran-kemenag"
+      }
+    ]
+  },
+  {
+    "id": "diniyah-lebih-hidup",
+    "judul": "Diniyah lebih hidup",
+    "ikon": "sparkles",
+    "deskripsi": "Satu kegiatan bergerak atau bermain untuk setiap mapel diniyah.",
+    "isi": [
+      {
+        "id": "berburu-hijaiyah",
+        "catatan": "Al-Qur'an"
+      },
+      {
+        "id": "sambung-ayat",
+        "catatan": "Tahfiz"
+      },
+      {
+        "id": "puzzle-hadis-niat",
+        "catatan": "Hadis"
+      },
+      {
+        "id": "kartu-asmaul-husna",
+        "catatan": "Akidah Akhlak"
+      },
+      {
+        "id": "estafet-urutan-wudu",
+        "catatan": "Fiqih"
+      },
+      {
+        "id": "reporter-sejarah-islam",
+        "catatan": "SKI"
+      },
+      {
+        "id": "bingo-kosakata-arab",
+        "catatan": "Bahasa Arab"
+      }
+    ]
+  },
+  {
+    "id": "paham-pecahan",
+    "judul": "Sampai paham pecahan",
+    "ikon": "chart-pie",
+    "deskripsi": "Dari benda nyata, gambar, lalu lambang.",
+    "isi": [
+      {
+        "id": "pecahan-kertas-lipat",
+        "catatan": "Mulai dari sini"
+      },
+      {
+        "id": "domino-pecahan",
+        "catatan": "Latihan pecahan senilai"
+      },
+      {
+        "id": "resep-berlipat",
+        "catatan": "Kaitkan dengan keseharian, kelas 5–6"
+      },
+      {
+        "id": "pecahan-tutor-sebaya",
+        "catatan": "Bacaan guru"
+      },
+      {
+        "id": "papan-pecahan-kelas-4",
+        "catatan": "Bacaan guru"
+      }
+    ]
+  },
+  {
+    "id": "tanpa-gawai-tanpa-listrik",
+    "judul": "Listrik padam, internet mati",
+    "ikon": "zap-off",
+    "deskripsi": "Kegiatan yang bisa langsung jalan dengan papan tulis dan suara.",
+    "isi": [
+      {
+        "id": "kata-berantai"
+      },
+      {
+        "id": "sambung-cerita"
+      },
+      {
+        "id": "tebak-angka-rahasia"
+      },
+      {
+        "id": "simon-says"
+      },
+      {
+        "id": "empat-kartu-24",
+        "catatan": "Kelas 5–6"
+      },
+      {
+        "id": "robot-manusia",
+        "catatan": "Belajar koding tanpa komputer"
+      },
+      {
+        "id": "gobak-sodor",
+        "catatan": "Di luar kelas"
+      }
+    ]
+  }
+]

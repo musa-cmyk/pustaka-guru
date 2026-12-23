@@ -2,6 +2,15 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "2026-12-23-templat-dan-paket",
+      "type": "update",
+      "title": "Templat administrasi dan paket bahan",
+      "body": "Unduh jurnal mengajar, daftar nilai, daftar hadir, dan modul ajar. Ada juga paket bahan untuk minggu pertama, persiapan ASTS, Ramadan, dan lainnya.",
+      "url": "https://musa-cmyk.github.io/pustaka-guru/paket/administrasi-awal-tahun/",
+      "date": "2026-12-23",
+      "pinned": false
+    },
+    {
       "id": "2026-12-23-bahan-bertambah",
       "type": "info",
       "title": "154 bahan baru",

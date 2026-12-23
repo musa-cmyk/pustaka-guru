@@ -1,0 +1,29 @@
+{
+  "id": "templat-modul-ajar-diniyah",
+  "judul": "Templat Modul Ajar Diniyah",
+  "rak": "administrasi",
+  "deskripsi": "Modul ajar untuk Fiqih, Akidah, Hadis, SKI, Al-Qur'an, dan Bahasa Arab. Ada bagian dalil, kitab rujukan, adab, dan rubrik praktik.",
+  "link": "https://musa-cmyk.github.io/pustaka-guru/templat/modul-ajar-diniyah.docx",
+  "untuk": [
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "quran",
+    "tahfiz",
+    "hadis",
+    "akidah",
+    "fiqih",
+    "ski",
+    "arab"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "waktu": "2026-12-23 15:00",
+  "rinci": {
+    "jenis": "Modul ajar/RPP",
+    "format": "Word, bisa dibuka di Google Docs"
+  }
+}

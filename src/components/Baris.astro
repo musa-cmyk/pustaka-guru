@@ -1,0 +1,12 @@
+---
+import { namaTingkat } from '../lib/data.mjs';
+import situs from '../situs.mjs';
+import Ikon from './Ikon.astro';
+const { b, data, catatan } = Astro.props;
+---
+<li data-b={data}>
+      <span class="ikon-rak" title={b.rak.nama}><Ikon nama={b.rak.ikon} ukuran={22} label={b.rak.nama} /></span>
+      <div class="isi-baris"><h2><a href={`${situs.dasar}bahan/${b.id}/`} data-buka>{b.judul}</a></h2><p>{b.deskripsi}</p>{catatan && <p class="catatan-paket">{catatan}</p>}
+        <p class="ciri">{[b.untuk.map((u) => u.nama).join(', '), namaTingkat(b), b.mapel.length > 2 ? `${b.mapel.length} mapel` : b.mapel.map((m) => m.nama).join(', '), b.rinci.durasi].filter(Boolean).map((t) => <span>{t}</span>)}{b.biaya === 'berbayar' && <span class="awas">Berbayar</span>}{b.pemeriksaan && <span class="dicoba"><Ikon nama="badge-check" ukuran={15} />Diperiksa {b.pemeriksaan.bidang}</span>}{b.coba.length > 0 && <span class="dicoba"><Ikon nama="check" ukuran={15} />Dicoba {b.coba.length} guru</span>}{b.bermasalah && <span class="awas">Link sedang bermasalah</span>}</p></div>
+      <button class="tombol-ikon" type="button" data-favorit={b.id} aria-pressed="false" aria-label={`Simpan ${b.judul}`}><Ikon nama="bookmark" /></button>
+    </li>

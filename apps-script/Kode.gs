@@ -20,8 +20,10 @@ const KOLOM = {
   Kiriman: ['Keputusan', 'Catatan untuk pengirim', 'Keadaan', 'Judul', 'Deskripsi', 'Rak', 'Link', 'Untuk', 'Tingkat', 'Mapel', 'Rincian', 'Sumber', 'Nama', 'Sekolah', 'Waktu', 'Kode', 'Email', 'ID respons', 'Link edit', 'Data'],
   Percobaan: ['Keputusan', 'Keadaan', 'Kode', 'Nama', 'Kelas', 'Catatan', 'Waktu', 'Email', 'ID respons'],
   Pesan: ['Keputusan', 'Keadaan', 'Jenis', 'Kode', 'Isi', 'Nama', 'Waktu', 'Email', 'ID respons'],
+  Pemeriksaan: ['Keputusan', 'Keadaan', 'Judul', 'Mapel', 'Diperiksa oleh', 'Bidang pemeriksa', 'Catatan', 'Tanggal', 'Kode', 'Sidik'],
 };
-const KEPUTUSAN = { Kiriman: ['Setuju', 'Perbaiki', 'Tolak', 'Sembunyikan'], Percobaan: ['Setuju', 'Tolak'], Pesan: ['Selesai', 'Sembunyikan bahan'] };
+const BIDANG = ['Guru umum', 'Guru diniyah'];
+const KEPUTUSAN = { Kiriman: ['Setuju', 'Perbaiki', 'Tolak', 'Sembunyikan'], Percobaan: ['Setuju', 'Tolak'], Pesan: ['Selesai', 'Sembunyikan bahan'], Pemeriksaan: ['Sudah benar', 'Perlu diperbaiki'] };
 const HASIL = { Setuju: 'Tampil', Perbaiki: 'Diminta perbaikan', Tolak: 'Ditolak', Sembunyikan: 'Disembunyikan', Selesai: 'Selesai', 'Sembunyikan bahan': 'Disembunyikan' };
 const JENIS_PESAN = ['Saran perbaikan', 'Permintaan bahan', 'Link bermasalah', 'Isi keliru', 'Hak cipta', 'Memuat data siswa'];
 
@@ -107,6 +109,19 @@ function perbaruiKesehatan(lama, hasil, tanggal) {
   const gagal = (lama && lama.gagal) || 0;
   return { keadaan: hasil, gagal: hasil === 'baik' ? 0 : hasil === 'ragu' ? gagal : gagal + 1, diperiksa: tanggal };
 }
+/** Menilai satu baris pemeriksaan terhadap isi bahan yang sedang tampil. Mengembalikan perubahan baris dan tanda untuk situs. */
+function nilaiPemeriksaan(b, d, tanggal) {
+  if (!d) return { ubah: { Keadaan: 'Tidak tampil di situs' } };
+  if (b.Keputusan === 'Perlu diperbaiki') return { ubah: { Keadaan: 'Perlu diperbaiki', Tanggal: '', Sidik: '' } };
+  if (b.Keputusan !== 'Sudah benar') return { ubah: { Keadaan: 'Belum diperiksa', Tanggal: '', Sidik: '' } };
+  if (b.Sidik && b.Sidik !== d.sidik) return { ubah: { Keputusan: '', Keadaan: 'Isinya berubah, periksa lagi', Tanggal: '', Sidik: '' } };
+  const oleh = bersih(b['Diperiksa oleh'], 60);
+  if (!oleh) return { ubah: { Keadaan: 'Isi kolom Diperiksa oleh' } };
+  if (BIDANG.indexOf(b['Bidang pemeriksa']) < 0) return { ubah: { Keadaan: 'Isi kolom Bidang pemeriksa' } };
+  if (d.diniyah && b['Bidang pemeriksa'] !== 'Guru diniyah') return { ubah: { Keadaan: 'Mapel diniyah harus diperiksa guru diniyah' } };
+  const sejak = b.Tanggal || tanggal;
+  return { ubah: { Keadaan: 'Bertanda di situs', Tanggal: sejak, Sidik: d.sidik }, tanda: { oleh, bidang: b['Bidang pemeriksa'] === 'Guru diniyah' ? 'diniyah' : 'umum', tanggal: sejak, sidik: d.sidik } };
+}
 /** Satu catatan per akun; yang terbaru menggantikan yang lama. */
 function susunPercobaan(baris, kode) {
   const per = {};
@@ -118,7 +133,7 @@ function susunPercobaan(baris, kode) {
 
 function onOpen() {
   SpreadsheetApp.getUi().createMenu('Pustaka Guru').addItem('1. Isi token GitHub', 'isiToken').addItem('2. Siapkan formulir', 'siapkan').addSeparator()
-    .addItem('Jalankan keputusan sekarang', 'jalankanKeputusan').addItem('Periksa semua link sekarang', 'periksaSemuaLink').addToUi();
+    .addItem('Perbarui tanda pemeriksaan', 'perbaruiPemeriksaan').addItem('Jalankan keputusan sekarang', 'jalankanKeputusan').addItem('Periksa semua link sekarang', 'periksaSemuaLink').addToUi();
 }
 const simpanan = () => PropertiesService.getScriptProperties();
 const hariIni = () => Utilities.formatDate(new Date(), ZONA, 'yyyy-MM-dd');
@@ -146,6 +161,8 @@ function siapkan() {
   ScriptApp.newTrigger('jalankanKeputusan').timeBased().everyHours(1).create();
   ScriptApp.newTrigger('periksaLinkHarian').timeBased().everyDays(1).atHour(2).inTimezone(ZONA).create();
   tulisBerkas('data/formulir.json', { kirim: forms.kirim.getPublishedUrl(), coba: tautanBerkode(forms.coba), saran: tautanBerkode(forms.saran) }, 'Pasang alamat formulir');
+  ScriptApp.newTrigger('perbaruiPemeriksaan').timeBased().everyHours(1).create();
+  perbaruiPemeriksaan();
   SpreadsheetApp.getUi().alert('Formulir siap. Tombol Kirim di situs aktif beberapa menit lagi.');
 }
 function siapkanLembar(ss, nama) {
@@ -155,6 +172,7 @@ function siapkanLembar(ss, nama) {
   lembar.setFrozenRows(1);
   lembar.getRange(2, 1, lembar.getMaxRows() - 1, kolom.length).setNumberFormat('@');
   lembar.getRange(2, 1, lembar.getMaxRows() - 1, 1).setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(KEPUTUSAN[nama], true).setAllowInvalid(false).build());
+  if (nama === 'Pemeriksaan') lembar.getRange(2, kolom.indexOf('Bidang pemeriksa') + 1, lembar.getMaxRows() - 1, 1).setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(BIDANG, true).setAllowInvalid(false).build());
   if (nama === 'Kiriman') lembar.hideColumns(kolom.indexOf('ID respons') + 1, 3);
 }
 function siapkanFormulir(kunci, buat) {
@@ -302,11 +320,12 @@ function terimaPesan(j, dasar) {
 
 /* ---------- Keputusan pemilik ---------- */
 
-function saatDiubah(e) { if (KOLOM[e.range.getSheet().getName()] && e.range.getColumn() === 1 && e.range.getRow() > 1) jalankanKeputusan(); }
+const BERKEPUTUSAN = ['Kiriman', 'Percobaan', 'Pesan'];
+function saatDiubah(e) { if (BERKEPUTUSAN.indexOf(e.range.getSheet().getName()) >= 0 && e.range.getColumn() === 1 && e.range.getRow() > 1) jalankanKeputusan(); }
 
 /** Dijalankan saat kolom Keputusan diubah, dan tiap jam untuk mengulang yang gagal. */
 function jalankanKeputusan() {
-  denganKunci(() => Object.keys(KOLOM).forEach((nama) => bacaBaris(nama).forEach((b) => {
+  denganKunci(() => BERKEPUTUSAN.forEach((nama) => bacaBaris(nama).forEach((b) => {
     if (!b.Keputusan || b.Keadaan === HASIL[b.Keputusan]) return;
     try { ({ Kiriman: putuskanKiriman, Percobaan: putuskanPercobaan, Pesan: putuskanPesan })[nama](b); isiSel(nama, b, 'Keadaan', HASIL[b.Keputusan]); }
     catch (g) { isiSel(nama, b, 'Keadaan', 'Gagal, dicoba lagi tiap jam: ' + g.message); }
@@ -315,7 +334,7 @@ function jalankanKeputusan() {
 function putuskanKiriman(b) {
   const catatan = b['Catatan untuk pengirim'] ? '\n\nCatatan pengelola: ' + b['Catatan untuk pengirim'] : '';
   if (b.Keputusan === 'Setuju') {
-    const e = Object.assign(JSON.parse(b.Data), { judul: bersih(b.Judul, 90), deskripsi: bersih(b.Deskripsi, 400) });
+    const e = Object.assign(JSON.parse(b.Data), { judul: bersih(b.Judul, 90), deskripsi: bersih(b.Deskripsi, 400), waktu: b.Waktu });
     if (!kodeSah(e.id)) throw new Error('kode bahan tidak sah');
     const coba = susunPercobaan(bacaBaris('Percobaan'), e.id);
     if (coba.length) e.coba = coba;
@@ -345,6 +364,33 @@ function sembunyikan(kode) {
   tulisBerkas(jalur(kode), { id: kode, sembunyi: true }, 'Sembunyikan bahan: ' + kode);
 }
 const jalur = (kode) => 'data/bahan/' + kode + '.json';
+
+/* ---------- Pemeriksaan isi oleh guru ---------- */
+
+/** Mengisi lembar Pemeriksaan dengan bahan baru, lalu mengirim semua tanda ke situs dalam satu kali tulis. */
+function perbaruiPemeriksaan() {
+  const r = UrlFetchApp.fetch(SITUS + 'periksa.json', { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return;
+  const daftar = JSON.parse(r.getContentText());
+  if (!daftar.length) return;
+  denganKunci(() => {
+    const baris = bacaBaris('Pemeriksaan'), ada = {}, tanda = {}, kolom = KOLOM.Pemeriksaan;
+    baris.forEach((b) => { ada[b.Kode] = true; });
+    daftar.filter((d) => !ada[d.id]).forEach((d) => baris.push({ Kode: d.id }));
+    baris.forEach((b) => {
+      const d = daftar.find((x) => x.id === b.Kode);
+      const h = nilaiPemeriksaan(b, d, hariIni());
+      Object.assign(b, d ? { Judul: d.judul, Mapel: d.mapel } : {}, h.ubah);
+      if (h.tanda) tanda[b.Kode] = h.tanda;
+    });
+    const lembar = lembarDari('Pemeriksaan');
+    if (lembar.getMaxRows() < baris.length + 1) lembar.insertRowsAfter(lembar.getMaxRows(), baris.length + 1 - lembar.getMaxRows());
+    lembar.getRange(2, 1, baris.length, kolom.length).setValues(baris.map((b) => kolom.map((k) => selAman(b[k] == null ? '' : b[k]))));
+    const lama = bacaBerkas('data/pemeriksaan.json');
+    const urut = (o) => JSON.stringify(Object.keys(o).sort().map((k) => [k, o[k].oleh, o[k].bidang, o[k].tanggal, o[k].sidik]));
+    if (urut(lama ? lama.isi : {}) !== urut(tanda)) tulisBerkas('data/pemeriksaan.json', tanda, 'Perbarui tanda pemeriksaan guru');
+  });
+}
 
 /* ---------- Pemeriksaan link ---------- */
 

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { alamatForm, bahan, pilihan, siapkanBahan } from '../src/lib/data.mjs';
+import { alamatForm, bahan, pilihan, siapkanBahan, sidikIsi } from '../src/lib/data.mjs';
 import { cocok, nilai, ratakan, uraikan } from '../src/scripts/cari.js';
 import { muat } from './bantu.mjs';
 
@@ -47,3 +47,12 @@ test('alamat formulir kosong menghasilkan teks kosong', () => assert.equal(typeo
 test('pencarian longgar menerima sebagian kata', () => { const q = uraikan('game pecahan'); const b = { judul: ratakan('Pecahan Senilai'), isi: ratakan('Pecahan Senilai kertas') }; assert.equal(nilai(b, q), 0); assert.ok(nilai(b, q, true) > 0); });
 test('setiap bahan punya jenis sekolah dan memakai pilihan yang berlaku', () => { for (const n of readdirSync('data/bahan')) { const e = JSON.parse(readFileSync(`data/bahan/${n}`, 'utf8')); if (e.sembunyi) continue; assert.ok(e.untuk.length, n); for (const k of ['untuk', 'tingkat', 'mapel']) for (const id of e[k]) assert.ok(pilihan[k].some((p) => p.id === id), `${n}: ${id}`); } });
 test('filter semua mapel diniyah', () => { const h = cari('', { mapel: 'diniyah' }); assert.ok(h.includes('estafet-urutan-wudu') && h.includes('tunjuk-benda-arab') && !h.includes('tepuk-kelipatan') && !h.includes('tiket-keluar')); });
+test('isi paket semuanya ada dan tidak berulang', () => { for (const p of JSON.parse(readFileSync('data/paket.json', 'utf8'))) { assert.equal(new Set(p.isi.map((i) => i.id)).size, p.isi.length, p.id); for (const i of p.isi) assert.ok(existsSync(`data/bahan/${i.id}.json`), `${p.id}: ${i.id}`); } });
+test('berkas templat yang ditautkan memang ada', () => { const t = bahan.filter((b) => b.templat); assert.equal(t.length, 5); for (const b of t) assert.ok(existsSync(`public/templat/${b.link.split('/').pop()}`), b.id); });
+test('tanda pemeriksaan di situs gugur bila isi berubah atau pemeriksanya bukan guru diniyah', () => {
+  const e = { id: 'x', judul: 'x', rak: 'ide', deskripsi: 'd', untuk: ['mi'], tingkat: [], mapel: ['fiqih'], rinci: {} };
+  const tanda = { oleh: 'Ustaz Ali', bidang: 'diniyah', tanggal: '2026-12-23', sidik: sidikIsi(e) };
+  assert.equal(siapkanBahan(e, {}, tanda).pemeriksaan.oleh, 'Ustaz Ali');
+  assert.equal(siapkanBahan({ ...e, sumber: 'baru' }, {}, tanda).pemeriksaan, null);
+  assert.equal(siapkanBahan(e, {}, { ...tanda, bidang: 'umum' }).pemeriksaan, null);
+});

@@ -1,0 +1,24 @@
+{
+  "id": "templat-modul-ajar",
+  "judul": "Templat Modul Ajar",
+  "rak": "administrasi",
+  "deskripsi": "Kerangka modul ajar dengan alur memahami, mengaplikasi, dan merefleksi, lengkap dengan petunjuk di setiap bagian.",
+  "link": "https://musa-cmyk.github.io/pustaka-guru/templat/modul-ajar.docx",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "waktu": "2026-12-23 15:01",
+  "rinci": {
+    "jenis": "Modul ajar/RPP",
+    "format": "Word, bisa dibuka di Google Docs"
+  }
+}

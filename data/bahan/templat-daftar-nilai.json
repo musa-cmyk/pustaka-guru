@@ -1,0 +1,24 @@
+{
+  "id": "templat-daftar-nilai",
+  "judul": "Templat Daftar Nilai",
+  "rak": "administrasi",
+  "deskripsi": "Nilai 12 mapel untuk 40 siswa. Nilai akhir, ketuntasan, dan rekap dihitung otomatis dengan bobot yang bisa kamu ubah.",
+  "link": "https://musa-cmyk.github.io/pustaka-guru/templat/daftar-nilai.xlsx",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "waktu": "2026-12-23 15:03",
+  "rinci": {
+    "jenis": "Daftar nilai",
+    "format": "Excel, bisa dibuka di Google Sheets"
+  }
+}

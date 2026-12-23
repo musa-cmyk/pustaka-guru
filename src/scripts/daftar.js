@@ -7,7 +7,7 @@ const baris = [...document.querySelectorAll('#daftar > li')].map((el, urutan) =>
   const d = JSON.parse(el.dataset.b);
   return { el, urutan, ...d, judul: ratakan(d.judul), isi: ratakan(d.isi) };
 });
-const isian = { untuk: $('untuk'), tingkat: $('tingkat'), mapel: $('mapel'), biaya: $('biaya'), urut: $('urut') };
+const isian = { untuk: $('untuk'), tingkat: $('tingkat'), mapel: $('mapel'), biaya: $('biaya'), periksa: $('periksa'), urut: $('urut') };
 const tab = [...document.querySelectorAll('[data-rak]')];
 const awal = new URLSearchParams(location.search);
 let rak = tab.some((t) => t.dataset.rak === awal.get('rak')) ? awal.get('rak') : '';
@@ -39,7 +39,8 @@ function gambar() {
   $('kosong-favorit').hidden = !(rak === 'favorit' && !favorit.length);
   $('kosong-hasil').hidden = !$('kosong-favorit').hidden;
   $('lebih').hidden = tampil.length <= batas;
-  $('hapus').hidden = !(f.untuk || f.tingkat || f.mapel || f.biaya || $('cari').value);
+  $('hapus').hidden = !(f.untuk || f.tingkat || f.mapel || f.biaya || f.periksa || $('cari').value);
+  $('sorotan').hidden = Boolean(rak) || !$('hapus').hidden;
   const p = new URLSearchParams();
   if (rak) p.set('rak', rak);
   if ($('cari').value.trim()) p.set('q', $('cari').value.trim());

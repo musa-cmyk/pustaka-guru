@@ -1,11 +1,11 @@
 ---
+import Baris from '../components/Baris.astro';
 import Ikon from '../components/Ikon.astro';
 import Dasar from '../layouts/Dasar.astro';
-import { bahan, namaTingkat, pilihan } from '../lib/data.mjs';
+import { bahan, formatTanggal, paket, pilihan } from '../lib/data.mjs';
 import situs from '../situs.mjs';
 const tab = [{ id: '', nama: 'Semua', ikon: 'library-big' }, ...pilihan.rak, { id: 'favorit', nama: 'Favorit', ikon: 'bookmark' }];
-const agama = (b) => b.mapel.some((m) => m.agama || m.diniyah);
-const data = (b) => JSON.stringify({ id: b.id, judul: b.judul, rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), diniyah: agama(b), biaya: b.biaya, coba: b.coba.length, isi: [b.judul, b.deskripsi, b.rak.nama, agama(b) ? 'diniyah' : '', b.penyumbang, b.inang, ...b.untuk.map((x) => x.nama), ...b.mapel.map((x) => x.nama), ...Object.values(b.rinci)].join(' ').slice(0, 1200) });
+const data = (b) => JSON.stringify({ id: b.id, judul: b.judul, rak: b.rak.id, untuk: b.untuk.map((x) => x.id), tingkat: b.tingkat.map((x) => x.id), mapel: b.mapel.map((x) => x.id), diniyah: b.diniyah, biaya: b.biaya, periksa: b.pemeriksaan ? 'sudah' : 'belum', coba: b.coba.length, isi: [b.judul, b.deskripsi, b.rak.nama, b.diniyah ? 'diniyah' : '', b.penyumbang, b.inang, ...b.untuk.map((x) => x.nama), ...b.mapel.map((x) => x.nama), ...Object.values(b.rinci)].join(' ').slice(0, 1200) });
 const umum = pilihan.mapel.filter((m) => !m.agama && !m.diniyah), diniyah = pilihan.mapel.filter((m) => m.agama || m.diniyah);
 ---
 <Dasar beranda>
@@ -18,20 +18,22 @@ const umum = pilihan.mapel.filter((m) => !m.agama && !m.diniyah), diniyah = pili
     <div class="tab-tab wadah" role="group" aria-label="Pilih rak">{tab.map((r) => <button type="button" data-rak={r.id} aria-pressed={String(r.id === '')}><Ikon nama={r.ikon} ukuran={18} /><span>{r.nama}</span><small>{r.id === 'favorit' ? 0 : bahan.filter((b) => !r.id || b.rak.id === r.id).length}</small></button>)}</div>
   </Fragment>
   <section id="map" class="map wadah" aria-label="Daftar bahan">
+    <div id="sorotan" class="sorotan">
+      <section aria-labelledby="judul-paket"><h2 id="judul-paket">Paket sesuai kebutuhan</h2>
+        <ul class="daftar-paket">{paket.map((p) => <li><a href={`${situs.dasar}paket/${p.id}/`}><Ikon nama={p.ikon} /><span>{p.judul}</span><small>{p.isi.length} bahan</small></a></li>)}</ul></section>
+      <section aria-labelledby="judul-baru"><h2 id="judul-baru">Baru ditambahkan</h2>
+        <ul class="daftar-baru">{bahan.slice(0, 5).map((b) => <li><a href={`${situs.dasar}bahan/${b.id}/`} data-buka>{b.judul}</a><small>{b.rak.nama} · {formatTanggal(b.ditambahkan)}</small></li>)}</ul></section>
+    </div>
     <div class="saring">
       <label>Untuk<select id="untuk"><option value="">Semua sekolah</option>{pilihan.untuk.map((u) => <option value={u.id}>{u.nama}</option>)}</select></label>
       <label>Kelas<select id="tingkat"><option value="">Semua kelas</option>{pilihan.tingkat.map((t) => <option value={t.id}>{t.nama}</option>)}</select></label>
       <label>Mapel<select id="mapel"><option value="">Semua mapel</option><optgroup label="Umum">{umum.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup><optgroup label="Diniyah"><option value="diniyah">Semua mapel diniyah</option>{diniyah.map((m) => <option value={m.id}>{m.nama}</option>)}</optgroup></select></label>
       <label>Biaya<select id="biaya"><option value="">Semua</option><option value="gratis">Gratis</option><option value="berbayar">Berbayar</option></select></label>
+      <label>Pemeriksaan<select id="periksa"><option value="">Semua</option><option value="sudah">Sudah diperiksa guru</option><option value="belum">Belum diperiksa</option></select></label>
       <label>Urutkan<select id="urut"><option value="baru">Terbaru</option><option value="coba">Paling banyak dicoba</option><option value="judul">Judul A–Z</option></select></label>
     </div>
     <div class="baris-status"><p id="status" aria-live="polite">{bahan.length} bahan</p><button id="hapus" class="tautan" type="button" data-hapus hidden>Hapus pencarian dan filter</button></div>
-    <ul id="daftar" class="daftar">{bahan.map((b) => <li data-b={data(b)}>
-      <span class="ikon-rak" title={b.rak.nama}><Ikon nama={b.rak.ikon} ukuran={22} label={b.rak.nama} /></span>
-      <div class="isi-baris"><h2><a href={`${situs.dasar}bahan/${b.id}/`} data-buka>{b.judul}</a></h2><p>{b.deskripsi}</p>
-        <p class="ciri">{[b.untuk.map((u) => u.nama).join(', '), namaTingkat(b), b.mapel.length > 2 ? `${b.mapel.length} mapel` : b.mapel.map((m) => m.nama).join(', '), b.rinci.durasi].filter(Boolean).map((t) => <span>{t}</span>)}{b.biaya === 'berbayar' && <span class="awas">Berbayar</span>}{b.coba.length > 0 && <span class="dicoba"><Ikon nama="check" ukuran={15} />Dicoba {b.coba.length} guru</span>}{b.bermasalah && <span class="awas">Link sedang bermasalah</span>}</p></div>
-      <button class="tombol-ikon" type="button" data-favorit={b.id} aria-pressed="false" aria-label={`Simpan ${b.judul}`}><Ikon nama="bookmark" /></button>
-    </li>)}</ul>
+    <ul id="daftar" class="daftar">{bahan.map((b) => <Baris b={b} data={data(b)} />)}</ul>
     <button id="lebih" class="tombol besar" type="button" hidden>Tampilkan lagi</button>
     <div id="kosong" class="kosong" hidden>
       <p id="kosong-favorit" hidden>Belum ada favorit. Tekan ikon penanda di samping bahan untuk menyimpannya di perangkat ini.</p>

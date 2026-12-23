@@ -6,7 +6,7 @@ Buka: **https://musa-cmyk.github.io/pustaka-guru/**
 
 Dibuat oleh **musa-cmyk · Ruang Digital** · [Dukung pengembangan](https://saweria.co/pixeldev) · Lisensi [GPL-3.0-or-later + NOTICE](#lisensi)
 
-Pustaka ini hanya menyimpan link dan penjelasan. Berkas tetap di Google Drive atau situs pemiliknya.
+Pustaka ini menyimpan link dan penjelasan. Berkas tetap di Google Drive atau situs pemiliknya, kecuali templat buatan sendiri di `public/templat/`.
 
 ## Memasang (sekali saja, di laptop)
 
@@ -55,12 +55,25 @@ Email masuk setiap ada kiriman yang lolos pemeriksaan awal. Buka Sheet dari HP a
 
 Sebelum menyetujui, buka berkasnya dan pastikan tidak ada nama, foto, atau nilai siswa, bukan bajakan, dan sumber materi agamanya tepat.
 
+## Memberi tanda "Sudah diperiksa guru"
+
+Lembar **Pemeriksaan** terisi otomatis dengan semua bahan yang tampil di situs.
+
+1. Buka halaman bahannya dan baca isinya. Untuk mapel diniyah, minta guru diniyah yang memeriksa.
+2. Isi **Diperiksa oleh** (nama ini tampil di situs) dan **Bidang pemeriksa**.
+3. Pilih **Sudah benar** atau **Perlu diperbaiki** di kolom Keputusan.
+4. Pilih menu **Pustaka Guru → Perbarui tanda pemeriksaan**, atau tunggu paling lama satu jam.
+
+Mapel diniyah hanya mendapat tanda bila bidang pemeriksanya **Guru diniyah**. Kalau isi bahan berubah, tandanya gugur dan barisnya meminta diperiksa lagi. Jangan mengurutkan atau mengubah lembar ini saat pembaruan sedang berjalan.
+
 ## Mengubah isi
 
 | Yang diubah | Tempatnya |
 |---|---|
 | Bahan | `data/bahan/<kode>.json` |
 | Pilihan rak, sekolah, tingkat, mapel | `data/pilihan.json`, lalu `npm run skrip`, tempel ulang `Kode.gs`, dan jalankan lagi **2. Siapkan formulir** |
+| Paket bahan | `data/paket.json` |
+| Templat Excel dan Word | `scripts/buat-templat.py` dan `scripts/buat-modul.cjs`, hasilnya di `public/templat/` |
 | Nama pendukung | `data/pendukung.json`, misalnya `[{ "nama": "Hamba Allah", "pesan": "Semoga berkah" }]` |
 | Pengumuman lonceng dan link donasi | `meta/info.json` |
 | Nama, alamat, atribusi | `src/situs.mjs` |

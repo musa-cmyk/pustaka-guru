@@ -130,3 +130,27 @@ test('ragu tidak menambah hitungan gagal, baik menghapusnya', () => {
   assert.equal(p({ gagal: 1 }, 'ragu', 't').gagal, 1);
   assert.equal(p({ gagal: 4 }, 'baik', 't').gagal, 0);
 });
+test('tanda pemeriksaan: diniyah hanya oleh guru diniyah, gugur bila isi berubah, dan cukup satu kali tulis', () => {
+  const url = 'https://musa-cmyk.github.io/pustaka-guru/periksa.json';
+  const daftar = [{ id: 'a', judul: 'A', mapel: 'Fiqih', diniyah: true, sidik: 's1' }, { id: 'b', judul: 'B', mapel: 'Matematika', diniyah: false, sidik: 's2' }];
+  const web = { [url]: [200, JSON.stringify(daftar)] };
+  const u = muat({ web });
+  const isi = (i, nilai) => { for (const [k, v] of Object.entries(nilai)) u.lembar.Pemeriksaan[i + 1][u.KOLOM.Pemeriksaan.indexOf(k)] = v; };
+  u.perbaruiPemeriksaan();
+  assert.deepEqual(u.baris('Pemeriksaan').map((b) => b.Keadaan), ['Belum diperiksa', 'Belum diperiksa']);
+  assert.equal(u.tulis.length, 0);
+  isi(0, { Keputusan: 'Sudah benar', 'Diperiksa oleh': 'Bu Ani', 'Bidang pemeriksa': 'Guru umum' });
+  isi(1, { Keputusan: 'Sudah benar', 'Diperiksa oleh': 'Bu Ani', 'Bidang pemeriksa': 'Guru umum' });
+  u.perbaruiPemeriksaan();
+  assert.match(u.baris('Pemeriksaan')[0].Keadaan, /guru diniyah/);
+  assert.deepEqual(Object.keys(u.repo['data/pemeriksaan.json']), ['b']);
+  isi(0, { 'Diperiksa oleh': 'Ustaz Ali', 'Bidang pemeriksa': 'Guru diniyah' });
+  u.perbaruiPemeriksaan(); u.perbaruiPemeriksaan();
+  assert.equal(u.tulis.length, 2);
+  assert.equal(u.repo['data/pemeriksaan.json'].a.bidang, 'diniyah');
+  daftar[0].sidik = 's9'; web[url] = [200, JSON.stringify(daftar)];
+  u.perbaruiPemeriksaan();
+  assert.deepEqual(Object.keys(u.repo['data/pemeriksaan.json']), ['b']);
+  assert.match(u.baris('Pemeriksaan')[0].Keadaan, /berubah/);
+  assert.equal(u.baris('Pemeriksaan')[0].Keputusan, '');
+});

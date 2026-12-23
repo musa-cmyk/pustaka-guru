@@ -1,0 +1,21 @@
+---
+import Baris from '../../components/Baris.astro';
+import Ikon from '../../components/Ikon.astro';
+import Dasar from '../../layouts/Dasar.astro';
+import { paket } from '../../lib/data.mjs';
+import situs from '../../situs.mjs';
+export const getStaticPaths = () => paket.map((p) => ({ params: { id: p.id }, props: { p } }));
+const { p } = Astro.props;
+const url = `${situs.alamat}paket/${p.id}/`;
+---
+<Dasar judul={p.judul} deskripsi={p.deskripsi} gambar={`paket-${p.id}`}>
+  <article class="wadah detail">
+    <a class="kembali" href={situs.dasar}><Ikon nama="arrow-left" ukuran={18} />Semua bahan</a>
+    <header>
+      <h1>{p.judul}</h1>
+      <p class="pengantar">{p.deskripsi}</p>
+      <a class="tombol besar" href={`https://wa.me/?text=${encodeURIComponent(`${p.judul}: ${p.deskripsi}\n${url}`)}`} target="_blank" rel="noopener"><Ikon nama="message-circle" ukuran={18} />Bagikan lewat WhatsApp</a>
+    </header>
+    <ul class="daftar">{p.isi.map((i) => <Baris b={i.b} catatan={i.catatan} />)}</ul>
+  </article>
+</Dasar>

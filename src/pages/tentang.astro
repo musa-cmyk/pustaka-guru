@@ -14,7 +14,9 @@ const lain = [['Trakteer', d.trakteer], ['GitHub Sponsors', d.github]].filter(([
     <h1>Tentang {situs.nama}</h1>
     <p class="pengantar">Tempat guru umum dan guru diniyah di SD, MI, dan SDIT/SDIP saling berbagi bahan mengajar.</p>
     <div class="prosa">
-      <p>Pustaka ini hanya menyimpan link dan penjelasan. Berkasnya tetap di Google Drive atau situs pemiliknya. Setiap kiriman diperiksa pengelola sebelum tampil.</p>
+      <p>Pustaka ini menyimpan link dan penjelasan. Berkasnya tetap di Google Drive atau situs pemiliknya, kecuali templat buatan sendiri yang bisa langsung diunduh.</p>
+      <p>Setiap kiriman dilihat pengelola sebelum tampil. Tanda <strong>Diperiksa guru</strong> berarti seorang guru sudah membaca isinya. Untuk mapel diniyah, tanda itu hanya diberikan oleh guru diniyah. Kalau isinya berubah, tandanya hilang sampai diperiksa lagi.</p>
+      <p>Banyak bahan awal disusun dengan bantuan AI dan belum diperiksa. Status setiap bahan tertulis di halamannya.</p>
       <p>Situs ini tidak melacak pengunjung. Favorit disimpan di perangkatmu sendiri.</p>
     </div>
     <section id="pembuat" class="pembuat"><h2>Pembuat</h2><p><strong>{situs.pembuat}</strong><span>{situs.brand}</span></p><p>{situs.atribusi}. Web app ini dirancang dan dikelola oleh seorang guru sekolah dasar.</p><a class="tautan-ikon" href={situs.github}><Ikon nama="code" ukuran={16} />{situs.github.replace('https://', '')}</a></section>

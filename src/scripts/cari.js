@@ -22,6 +22,7 @@ export function cocok(b, f) {
   if (f.rak && b.rak !== f.rak) return 0;
   if (f.untuk && !b.untuk.includes(f.untuk)) return 0;
   if (f.biaya && b.biaya !== f.biaya) return 0;
+  if (f.periksa && b.periksa !== f.periksa) return 0;
   if (f.tingkat && b.tingkat.length && !b.tingkat.includes(f.tingkat)) return 0;
   if (f.mapel === 'diniyah') return b.diniyah ? 2 : 0;
   if (f.mapel && !b.mapel.includes(f.mapel)) return b.mapel.includes('lintas') ? 1 : 0;

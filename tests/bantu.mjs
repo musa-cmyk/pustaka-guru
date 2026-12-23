@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-const NAMA = 'PILIHAN KOLOM T bersih bacaLink sidikLink nilaiBalasan kodeSah buatKode susunEntri cariMasalah perbaruiKesehatan susunPercobaan saatFormulir jalankanKeputusan periksaLink periksaSemuaLink selAman'.split(' ');
+const NAMA = 'PILIHAN KOLOM T bersih bacaLink sidikLink nilaiBalasan kodeSah buatKode susunEntri cariMasalah perbaruiKesehatan susunPercobaan saatFormulir jalankanKeputusan periksaLink periksaSemuaLink selAman nilaiPemeriksaan perbaruiPemeriksaan'.split(' ');
 
 /** Memuat Apps Script dengan Google dan GitHub tiruan. */
 export function muat({ web = {}, repo = {} } = {}) {
@@ -10,7 +10,7 @@ export function muat({ web = {}, repo = {} } = {}) {
   const buka = (nama) => {
     const isi = (lembar[nama] ??= [[]]);
     return {
-      getLastRow: () => isi.length,
+      getLastRow: () => isi.length, getMaxRows: () => 1000,
       getRange: (b, k, nb = 1, nk = 1) => ({
         getValues: () => Array.from({ length: nb }, (_, i) => Array.from({ length: nk }, (_, j) => isi[b - 1 + i]?.[k - 1 + j] ?? '')),
         setValues: (v) => v.forEach((baris, i) => { isi[b - 1 + i] ??= []; baris.forEach((s, j) => { isi[b - 1 + i][k - 1 + j] = s; }); }),

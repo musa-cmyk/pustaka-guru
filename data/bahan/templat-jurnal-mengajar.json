@@ -1,0 +1,24 @@
+{
+  "id": "templat-jurnal-mengajar",
+  "judul": "Templat Jurnal Mengajar",
+  "rak": "administrasi",
+  "deskripsi": "Catat pertemuan, materi, dan tindak lanjut. Hari terisi sendiri, dan jam pelajaran direkap per bulan untuk 15 mapel.",
+  "link": "https://musa-cmyk.github.io/pustaka-guru/templat/jurnal-mengajar.xlsx",
+  "untuk": [
+    "sd",
+    "mi",
+    "sdit"
+  ],
+  "tingkat": [],
+  "mapel": [
+    "lintas"
+  ],
+  "biaya": "gratis",
+  "penyumbang": "Pustaka Guru",
+  "ditambahkan": "2026-12-23",
+  "waktu": "2026-12-23 15:04",
+  "rinci": {
+    "jenis": "Jurnal mengajar",
+    "format": "Excel, bisa dibuka di Google Sheets"
+  }
+}
