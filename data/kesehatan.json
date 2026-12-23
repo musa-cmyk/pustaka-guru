@@ -1,1 +1,72 @@
-{}
+{
+  "baamboozle": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "code-org-tanpa-komputer": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "eksperimen-ipas-gundaling": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "hadis-tikrar-sdit": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "kelola-kelas-disiplin-motivasi": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "literacy-cloud": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "panduan-ksp-2025": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-24"
+  },
+  "pecahan-tutor-sebaya": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "quizlet": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "scribd-administrasi-kelas-lengkap": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "scribd-kurikulum-diniyah-awaliyah": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "storyweaver": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "templat-modul-ajar-diniyah": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  },
+  "wordwall-pancasila": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-24"
+  }
+}
