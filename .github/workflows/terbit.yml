@@ -2,6 +2,7 @@ name: Terbitkan situs
 on:
   push:
     branches: [main]
+    paths-ignore: ['README.md', 'docs/**']
   workflow_dispatch:
 permissions: {}
 concurrency: { group: terbit-situs, cancel-in-progress: true }
