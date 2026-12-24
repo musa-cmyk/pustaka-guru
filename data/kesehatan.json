@@ -68,5 +68,75 @@
     "keadaan": "baik",
     "gagal": 0,
     "diperiksa": "2026-12-24"
+  },
+  "bimbingan-tahsin-sdit": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "cp-agama-2026": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "flashcard-inggris-kelas-3": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-25"
+  },
+  "hafalan-metode-talaqqi": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-25"
+  },
+  "kelola-kelas-pasirjati": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "membaca-lancar-kelas-rendah": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "panduan-mapel-pancasila": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-25"
+  },
+  "permainan-tradisional-disiplin": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "quran-kemenag": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "scribd-fiqih-diniyah-tiga-tingkat": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "scribd-rpp-fiqih-diniyah-2": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "strategi-membaca-permulaan": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "templat-modul-ajar": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
+  },
+  "wordwall": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-25"
   }
 }
