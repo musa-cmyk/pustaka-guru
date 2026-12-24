@@ -1,0 +1,31 @@
+<!DOCTYPE html><meta charset="utf-8"><!-- Tata letak gambar README, dirangkai oleh susun.py. IN/ diganti folder potret, HURUF diganti berkas huruf. -->
+<style>
+@font-face{font-family:Jakarta;src:url(HURUF);font-weight:200 800}
+*{box-sizing:border-box}body{margin:0;background:transparent;font-family:Jakarta,sans-serif;color:#134235}img{display:block;width:100%}
+#banner{width:1600px;height:800px;background:#8fcfb0;position:relative;overflow:hidden}
+#banner .teks{position:absolute;left:84px;top:0;bottom:0;width:600px;display:flex;flex-direction:column;justify-content:center}
+#banner h1{font-size:108px;line-height:.98;margin:36px 0 30px;font-weight:800;letter-spacing:-5px}#banner p{font-size:42px;line-height:1.32;margin:0;font-weight:500;letter-spacing:-.6px}
+.laptop{position:absolute;left:744px;top:104px;width:1000px;border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(12,46,36,.38)}
+.hp{border:12px solid #0c1a16;border-radius:58px;overflow:hidden;background:#0c1a16}.hp img{border-radius:46px}
+#banner .hp{position:absolute;left:1196px;top:226px;width:316px;box-shadow:0 26px 60px rgba(12,46,36,.45)}
+.langkah{display:inline-block;width:560px;height:1172px;padding:44px 48px 0;background:#ddebe2;border-radius:44px;overflow:hidden;vertical-align:top}
+.langkah b{display:block;height:148px;font-size:49px;line-height:1.18;font-weight:750;letter-spacing:-1.4px;text-wrap:balance}
+.pasang{display:flex;gap:28px;width:1148px;padding-bottom:28px}
+.jendela{display:inline-block;width:1400px;border:2px solid #b7c2b9;border-radius:22px;overflow:hidden}.jendela.g{border-color:#38584c}
+.tombol{display:inline-flex;align-items:center;gap:22px;height:116px;padding:0 48px 0 40px;border-radius:28px;background:#f6a13a;color:#0c2e24;font-size:39px;font-weight:750;letter-spacing:-.8px;border:2px solid #f6a13a}
+.tombol.w{background:#134235;color:#fff;border-color:#4b7a69}.tombol svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<div id="banner"><div class="teks"><svg width="132" height="132" viewBox="0 0 64 64">LAMBANG</svg><h1>Pustaka Guru</h1><p>Bahan mengajar untuk SD, MI, dan SDIT, diisi bersama sesama guru.</p></div>
+<div class="laptop"><img src="IN/laptop-terang.png"></div><div class="hp"><img src="IN/hp-bahan.png"></div></div>
+<div class="pasang" id="langkah-1-2">
+<div class="langkah"><b>1. Cari, atau pilih paket</b><div class="hp"><img src="IN/hp-beranda.png"></div></div>
+<div class="langkah"><b>2. Saring sesuai kelasmu</b><div class="hp"><img src="IN/hp-saring.png"></div></div>
+</div>
+<div class="pasang" id="langkah-3-4">
+<div class="langkah"><b>3. Buka dan pakai di kelas</b><div class="hp"><img src="IN/hp-bahan.png"></div></div>
+<div class="langkah"><b>4. Kirim bahan andalanmu</b><div class="hp"><img src="IN/hp-kirim.png"></div></div>
+</div>
+<div class="jendela" id="laptop-terang"><img src="IN/laptop-terang.png"></div>
+<div class="jendela g" id="laptop-gelap"><img src="IN/laptop-gelap.png"></div>
+<div style="padding:12px"><div class="tombol" id="tombol-buka">Buka aplikasi<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+<div style="padding:12px"><div class="tombol w" id="tombol-kirim"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Kirim bahan</div></div>
