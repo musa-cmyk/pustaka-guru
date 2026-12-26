@@ -203,5 +203,70 @@
     "keadaan": "baik",
     "gagal": 0,
     "diperiksa": "2026-12-26"
+  },
+  "blooket": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "disiplin-bukan-hukuman": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "gimkit": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "jurnal-fiqih-permainan-gerak": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "kka-berpikir-komputasional": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "mufradat-kotak-kartu": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "papan-pecahan-kelas-4": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "phet-ipa-kelas-4": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "ruang-gtk": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "scribd-ice-breaking-5-menit": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "sifat-bangun-datar-kelas-4": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "tahfiz-tahsin-min-demak": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
+  },
+  "tinjauan-wordwall-sd": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-27"
   }
 }
