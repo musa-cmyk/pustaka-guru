@@ -268,5 +268,75 @@
     "keadaan": "ragu",
     "gagal": 0,
     "diperiksa": "2026-12-27"
+  },
+  "abc-lima-dasar-arab": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "buku-pai-bahasa-arab-kemenag": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "domino-kosakata-arab": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "gotong-royong-bal-budih": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "jurnal-ice-breaking-kelas-4": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "learningapps": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "mufradat-lompat-kotak": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "pecahan-benda-konkret-kelas-3": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "pjbl-ipas-bangkala": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "scratch": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "scribd-ice-breaking-kelas-1-3": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "ski-kartu-peran": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "templat-absensi": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
+  },
+  "tujuh-kebiasaan-disiplin": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-28"
   }
 }
