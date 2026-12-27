@@ -19,7 +19,7 @@ const lain = [['Trakteer', d.trakteer], ['GitHub Sponsors', d.github]].filter(([
       <p>Banyak bahan awal disusun dengan bantuan AI dan belum diperiksa. Status setiap bahan tertulis di halamannya.</p>
       <p>Situs ini tidak melacak pengunjung. Favorit disimpan di perangkatmu sendiri.</p>
     </div>
-    <section id="pembuat" class="pembuat"><h2>Pembuat</h2><p><strong>{situs.pembuat}</strong><span>{situs.brand}</span></p><p>{situs.atribusi}. Web app ini dirancang dan dikelola oleh seorang guru sekolah dasar.</p><a class="tautan-ikon" href={situs.github}><Ikon nama="code" ukuran={16} />{situs.github.replace('https://', '')}</a></section>
+    <section id="pembuat" class="pembuat"><h2>Pembuat</h2><p><strong>{situs.pembuat}</strong><span><a href={situs.web} target="_blank" rel="noopener">{situs.brand}</a></span></p><p>Dibuat oleh {situs.pembuat} · <a href={situs.web} target="_blank" rel="noopener">{situs.brand}</a>. Web app ini dirancang dan dikelola oleh seorang guru sekolah dasar.</p><a class="tautan-ikon" href={situs.github}><Ikon nama="code" ukuran={16} />{situs.github.replace('https://', '')}</a></section>
     <section id="dukung" class="dukung">
       <div><h2>Dukung pengembang</h2><p>{d.message}</p><p>Semua bahan tetap terbuka, dengan atau tanpa dukungan.</p>
         <a class="tombol utama besar" href={d.saweria || situs.saweria} target="_blank" rel="noopener"><Ikon nama="coffee" ukuran={18} />Dukung lewat Saweria</a>
