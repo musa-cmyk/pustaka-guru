@@ -338,5 +338,75 @@
     "keadaan": "baik",
     "gagal": 0,
     "diperiksa": "2026-12-28"
+  },
+  "akidah-role-playing": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "canva-ai-guru": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "educandy": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "guru-membaca-permulaan-bima": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "kahoot": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "lets-read": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "murajaah-sd-muhammadiyah": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "pecahan-kertas-lipat-unesa": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-29"
+  },
+  "pjbl-kolaborasi-ipas": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "scribd-administrasi-kelas-2025": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "scribd-jurnal-harian-guru": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "ski-role-playing-mi": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "templat-daftar-nilai": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
+  },
+  "wayground": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-29"
   }
 }
