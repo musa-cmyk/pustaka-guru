@@ -408,5 +408,75 @@
     "keadaan": "baik",
     "gagal": 0,
     "diperiksa": "2026-12-29"
+  },
+  "akidah-sopan-santun": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "canva-ppt-pendidikan": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "educaplay": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "hadis-gerakan-sdit": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-30"
+  },
+  "kartu-kwartet-arab": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-30"
+  },
+  "lima-situs-buku-anak": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "panduan-7-kebiasaan": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "pecahan-sdit-kelas-2": {
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2026-12-30"
+  },
+  "poster-ipas-pjbl": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "scribd-administrasi-kelas-excel": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "scribd-jurnal-pembelajaran-kelas": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "slidesgo-sd": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "templat-jurnal-mengajar": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
+  },
+  "word-explorer-cards": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2026-12-30"
   }
 }
