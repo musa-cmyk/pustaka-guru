@@ -70,74 +70,74 @@
     "diperiksa": "2026-12-31"
   },
   "bimbingan-tahsin-sdit": {
-    "keadaan": "baik",
+    "keadaan": "ragu",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "cp-agama-2026": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "flashcard-inggris-kelas-3": {
     "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-25"
+    "gagal": 2,
+    "diperiksa": "2027-01-01"
   },
   "hafalan-metode-talaqqi": {
     "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-25"
+    "gagal": 2,
+    "diperiksa": "2027-01-01"
   },
   "kelola-kelas-pasirjati": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "membaca-lancar-kelas-rendah": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "panduan-mapel-pancasila": {
     "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-25"
+    "gagal": 2,
+    "diperiksa": "2027-01-01"
   },
   "permainan-tradisional-disiplin": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "quran-kemenag": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "scribd-fiqih-diniyah-tiga-tingkat": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "scribd-rpp-fiqih-diniyah-2": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "strategi-membaca-permulaan": {
-    "keadaan": "baik",
-    "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2027-01-01"
   },
   "templat-modul-ajar": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "wordwall": {
     "keadaan": "ragu",
     "gagal": 0,
-    "diperiksa": "2026-12-25"
+    "diperiksa": "2027-01-01"
   },
   "bingo-arab-sd": {
     "keadaan": "ragu",
