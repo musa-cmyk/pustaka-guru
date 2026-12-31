@@ -29,11 +29,6 @@
     "gagal": 0,
     "diperiksa": "2026-12-31"
   },
-  "panduan-ksp-2025": {
-    "keadaan": "mati",
-    "gagal": 2,
-    "diperiksa": "2026-12-31"
-  },
   "pecahan-tutor-sebaya": {
     "keadaan": "ragu",
     "gagal": 0,
@@ -79,16 +74,6 @@
     "gagal": 0,
     "diperiksa": "2027-01-01"
   },
-  "flashcard-inggris-kelas-3": {
-    "keadaan": "mati",
-    "gagal": 2,
-    "diperiksa": "2027-01-01"
-  },
-  "hafalan-metode-talaqqi": {
-    "keadaan": "mati",
-    "gagal": 2,
-    "diperiksa": "2027-01-01"
-  },
   "kelola-kelas-pasirjati": {
     "keadaan": "baik",
     "gagal": 0,
@@ -97,11 +82,6 @@
   "membaca-lancar-kelas-rendah": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2027-01-01"
-  },
-  "panduan-mapel-pancasila": {
-    "keadaan": "mati",
-    "gagal": 2,
     "diperiksa": "2027-01-01"
   },
   "permainan-tradisional-disiplin": {
@@ -154,11 +134,6 @@
     "gagal": 0,
     "diperiksa": "2026-12-26"
   },
-  "ice-breaking-ipas-mi": {
-    "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-26"
-  },
   "kesulitan-membaca-kelas-rendah": {
     "keadaan": "baik",
     "gagal": 0,
@@ -167,11 +142,6 @@
   "motivasi-permainan-tradisional": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
-  },
-  "panduan-pembelajaran-asesmen-2025": {
-    "keadaan": "mati",
-    "gagal": 1,
     "diperiksa": "2026-12-26"
   },
   "phet-indonesia": {
@@ -279,11 +249,6 @@
     "gagal": 0,
     "diperiksa": "2026-12-28"
   },
-  "domino-kosakata-arab": {
-    "keadaan": "ragu",
-    "gagal": 0,
-    "diperiksa": "2026-12-28"
-  },
   "gotong-royong-bal-budih": {
     "keadaan": "baik",
     "gagal": 0,
@@ -374,11 +339,6 @@
     "gagal": 0,
     "diperiksa": "2026-12-29"
   },
-  "pecahan-kertas-lipat-unesa": {
-    "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-29"
-  },
   "pjbl-kolaborasi-ipas": {
     "keadaan": "baik",
     "gagal": 0,
@@ -424,16 +384,6 @@
     "gagal": 0,
     "diperiksa": "2026-12-30"
   },
-  "hadis-gerakan-sdit": {
-    "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-30"
-  },
-  "kartu-kwartet-arab": {
-    "keadaan": "mati",
-    "gagal": 1,
-    "diperiksa": "2026-12-30"
-  },
   "lima-situs-buku-anak": {
     "keadaan": "baik",
     "gagal": 0,
@@ -442,11 +392,6 @@
   "panduan-7-kebiasaan": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-30"
-  },
-  "pecahan-sdit-kelas-2": {
-    "keadaan": "mati",
-    "gagal": 1,
     "diperiksa": "2026-12-30"
   },
   "poster-ipas-pjbl": {
