@@ -120,59 +120,59 @@
     "diperiksa": "2027-01-01"
   },
   "bingo-arab-sd": {
-    "keadaan": "ragu",
-    "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "keadaan": "mati",
+    "gagal": 1,
+    "diperiksa": "2027-01-02"
   },
   "cs-unplugged": {
     "keadaan": "ragu",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "flashcard-inggris-kelas-4": {
     "keadaan": "ragu",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "kesulitan-membaca-kelas-rendah": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "motivasi-permainan-tradisional": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "phet-indonesia": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "roda-putar-ipas": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "scribd-format-buku-guru": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "sibi": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "tahfiz-sdit-al-hasan": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "tinjauan-wordwall-matematika": {
     "keadaan": "baik",
     "gagal": 0,
-    "diperiksa": "2026-12-26"
+    "diperiksa": "2027-01-02"
   },
   "blooket": {
     "keadaan": "ragu",
@@ -423,5 +423,15 @@
     "keadaan": "baik",
     "gagal": 0,
     "diperiksa": "2026-12-30"
+  },
+  "ice-breaking-ipas-mi": {
+    "keadaan": "baik",
+    "gagal": 0,
+    "diperiksa": "2027-01-02"
+  },
+  "panduan-pembelajaran-asesmen-2025": {
+    "keadaan": "ragu",
+    "gagal": 0,
+    "diperiksa": "2027-01-02"
   }
 }
